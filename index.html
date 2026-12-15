@@ -116,7 +116,8 @@ header.top .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:1.5em;alig
 .empty{display:none;padding:2em;border:2px dashed var(--rosa-prof);border-radius:14px;text-align:center}
 .empty.on{display:block}
 .more{text-align:center;margin-top:1.6em}
-.more[hidden]{display:none}
+.more:has(#more[hidden]){display:none}
+#more[hidden]{display:none!important}
 
 /* ---------- cómo pedir ---------- */
 .how{background:var(--vino-hondo);padding:3.4em 0}
@@ -395,13 +396,6 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--vino-suave);padding-to
 </style>
 </head>
 <body>
-
-<div class="mk" role="group" aria-label="Cambiar vista de la página">
-  <span>Vista</span>
-  <button data-v="" aria-pressed="true">Escritorio</button>
-  <button data-v="tablet" aria-pressed="false">Tablet</button>
-  <button data-v="mobile" aria-pressed="false">Móvil</button>
-</div>
 
 <div class="stage">
 <div class="site" id="site">
@@ -885,7 +879,6 @@ const P=[
  {"img":"img/armaf-body-spray-odyssey-mega.jpg","b":"Armaf","n":"Body Spray Odyssey Mega","t":["Masculino","Árabe","Body spray"],"c":"","sz":[{"ml":0,"p":4500,"st":1,"u":"Body spray"}],"a":["Especiado","Amaderado"],"d":"Body spray de la línea Odyssey Mega: aroma fresco y enérgico, para el día a día y para reaplicar cuando lo necesites.","k":"Body"},
  {"img":"img/gucci-set-flora-gorgeous-jasmine-50ml.jpg","b":"Gucci","n":"Set Flora Gorgeous Jasmine","t":["Femenino","Diseñador","Set"],"c":"","sz":[{"ml":50,"p":53500,"st":1,"u":"50 ml + 10 ml"}],"a":["Floral"],"d":"Set de la línea Flora Gorgeous Jasmine de Gucci: perfume EDP de 50 ml más una presentación de viaje de 10 ml. Un floral pensado para regalar o para llevar contigo. El contenido exacto de las piezas puede variar según la presentación; consúltalo por WhatsApp.","k":"Set"},
  {"img":"img/afnan-set-9pm.jpg","b":"Afnan","n":"Set 9pm","t":["Masculino","Árabe","Set"],"c":"","sz":[{"ml":0,"p":32000,"st":1,"u":"Set de 3 piezas"}],"a":["Dulce","Especiado","Ámbar"],"d":"Set de la línea 9pm de Afnan, con presentación de regalo. Su aroma es dulce y especiado, con manzana y canela sobre vainilla y ámbar. El contenido exacto de las piezas puede variar según la presentación; consúltalo por WhatsApp.","nt":{"s":"bergamota, lavandín, canela, manzana","c":"lirio de los valles, flor de azahar","f":"pachulí, ámbar, vainilla, haba tonka"},"k":"Set"},
- {"b":"Jean Paul Gaultier","n":"Le Beau Paradise Garden","t":["Masculino","Diseñador"],"c":"EDP","sz":[],"a":["Fresco","Amaderado","Frutal"],"img":"img/Jean%20Paul%20Gaultier%20-%20Le%20Beau%20Paradise%20Garden%20-%20Anuncio.png","d":"Una fragancia verde y acuática que abre con agua de coco, pasa a un corazón de higo verde y termina con un fondo de sándalo.","nt":{"s":"agua de coco","c":"higo verde","f":"sándalo"},"k":"Perfume"},
  {"b":"Jean Paul Gaultier","n":"Le Male","t":["Masculino","Diseñador"],"c":"EDT","sz":[],"a":["Fresco","Ámbar"],"img":"img/Jean%20Paul%20Gaultier%20-%20Le%20Male%20-%20Anuncio.jpg","d":"La menta aporta una salida fresca, seguida de un corazón limpio de lavanda y un fondo cálido de vainilla.","nt":{"s":"menta","c":"lavanda","f":"vainilla"},"k":"Perfume"},
  {"b":"Jean Paul Gaultier","n":"Le Male Elixir Absolu","t":["Masculino","Diseñador"],"c":"Parfum Intense","sz":[],"a":["Ámbar","Especiado","Frutal"],"img":"img/Jean%20Paul%20Gaultier%20-%20Le%20Male%20Elixir%20Absolu%20-%20Anuncio.jpg","d":"Una fragancia ambarada y especiada que abre con ciruela, evoluciona hacia la lavanda y termina con un fondo cálido de haba tonka.","nt":{"s":"ciruela","c":"lavanda","f":"haba tonka"},"k":"Perfume"},
 ].map((x,i)=>({img:"",k:"Perfume",...x,i}));
@@ -950,7 +943,7 @@ function renderGrid(){
   if(fk)parts.push({Perfume:"Perfumes",Set:"Sets",Body:"Body mist y cremas",Tester:"Testers"}[fk]);
   $("count").textContent=r.length+(r.length===1?" producto":" productos")+(parts.length?" · "+parts.join(" · "):"");
   $("more").hidden=r.length<=lim;
-  $("more").textContent=`Ver más productos (${r.length-lim} restantes)`;
+  if(r.length>lim)$("more").textContent=`Ver más productos (${r.length-lim} restantes)`;
   $("clrf").hidden=!(f||fa||fk||sq);
   document.querySelectorAll("#kchips .chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.k===fk));
   $("empty").classList.toggle("on",!r.length);
