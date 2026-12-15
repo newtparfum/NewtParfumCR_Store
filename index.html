@@ -1,0 +1,1121 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newt Parfum · Perfumes originales en Costa Rica</title>
+<meta name="description" content="Perfumes 100 % originales en Costa Rica. Arma tu pedido y solicítalo por WhatsApp. Entregas en la GAM.">
+<meta name="theme-color" content="#4A1F2B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%3E%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22112%22%20fill%3D%22%234A1F2B%22/%3E%3Cg%20transform%3D%22translate%28256%2C87.03999999999999%29%20scale%284.156457564575646%29%22%20fill%3D%22none%22%20stroke%3D%22%23F0DCD2%22%20stroke-width%3D%222.6%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22-11%22%20y%3D%220%22%20width%3D%2222%22%20height%3D%229%22%20rx%3D%222%22%20fill%3D%22%23D9A79A%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M-7%209%20V22%20M7%209%20V22%22/%3E%3Crect%20x%3D%22-26%22%20y%3D%2222%22%20width%3D%2252%22%20height%3D%2258%22%20rx%3D%2210%22/%3E%3Cpath%20d%3D%22M-12%2036%20Q12%2048%2012%2066%20Q-12%2054%20-12%2036%20Z%22%20fill%3D%22%23D9A79A%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M-12%2036%20V66%20M12%2036%20V66%22/%3E%3C/g%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --vino:#4A1F2B; --vino-hondo:#3A1722; /* tono derivado para separar secciones */
+  --rosa:#D9A79A; --crema:#F0DCD2; --rosa-prof:#B97A74; --vino-suave:#7A4350;
+  --serif:"Cormorant Garamond",Georgia,serif; --sans:"Jost",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{background:#2a1019;font-family:var(--sans);color:var(--crema);-webkit-font-smoothing:antialiased}
+
+/* ---------- barra del mockup (no es parte del sitio) ---------- */
+.mk{position:sticky;top:0;z-index:100;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;
+  padding:10px 18px;background:#fff;color:#222;font:14px/1.2 system-ui,sans-serif;border-bottom:3px solid var(--rosa)}
+.mk b{font-weight:600}
+.mk .g{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.mk button{font:inherit;padding:7px 14px;border-radius:8px;border:1px solid #bbb;background:#fff;cursor:pointer}
+.mk button[aria-pressed=true]{background:#4A1F2B;color:#fff;border-color:#4A1F2B}
+
+.stage{display:flex;justify-content:center;padding:20px 12px 40px}
+.site{--fs:18px;font-size:var(--fs);container-type:inline-size;width:100%;max-width:1320px;background:var(--vino);
+  line-height:1.55;position:relative;transition:max-width .25s}
+.site.tablet{max-width:780px}.site.mobile{max-width:390px}
+
+/* ---------- accesibilidad base ---------- */
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rosa);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--rosa);color:var(--vino);padding:12px 18px;border-radius:8px;z-index:200;font-weight:600}
+.skip:focus{left:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.wrap{padding-left:3em;padding-right:3em}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1}
+h2{font-size:2.3em;margin-bottom:.35em}
+.lead{font-size:1.1em;max-width:36em;opacity:.95}
+
+/* botones: mínimo 48 px de alto */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:3em;padding:.55em 1.4em;border-radius:999px;
+  font:600 1em var(--sans);text-decoration:none;border:2px solid var(--rosa);color:var(--crema);background:transparent;cursor:pointer}
+.btn:hover{background:rgba(217,167,154,.15)}
+.btn.main{background:var(--rosa);color:var(--vino)}
+.btn.main:hover{background:var(--crema);border-color:var(--crema)}
+.btn svg,.ico{width:1.25em;height:1.25em;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- barra superior ---------- */
+.util{background:var(--vino-hondo);font-size:.82em;padding:.5em 0}
+.util .wrap{display:flex;justify-content:space-between;gap:1em;flex-wrap:wrap;align-items:center}
+.util a{text-decoration:none;display:inline-flex;align-items:center;gap:.4em;min-height:2em}
+.util a:hover{text-decoration:underline}
+.util .lt{display:flex;gap:1.4em;flex-wrap:wrap}
+.tsz{display:flex;align-items:center;gap:.4em}
+.tsz button{min-width:2.4em;min-height:2.2em;border-radius:6px;border:1px solid var(--rosa);background:transparent;color:var(--crema);font:600 1em var(--sans);cursor:pointer}
+.tsz button:hover{background:var(--rosa);color:var(--vino)}
+
+/* ---------- cabecera ---------- */
+header.top{padding:1em 0;border-bottom:1px solid var(--vino-suave)}
+header.top .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:1.5em;align-items:center}
+.logo{display:flex;align-items:center;gap:.7em;text-decoration:none;color:var(--crema)}
+.logo svg{height:3em;width:auto}
+.logo .n{display:block;font:700 1.9em/1 var(--serif);letter-spacing:.14em}
+.logo .p{display:block;font:500 .68em var(--sans);letter-spacing:.5em;color:var(--rosa);margin-top:.25em}
+.search{position:relative;max-width:34em;width:100%;justify-self:center}
+.search input{width:100%;min-height:3em;border-radius:999px;border:2px solid var(--rosa-prof);background:var(--crema);color:var(--vino);
+  padding:.5em 1em .5em 3em;font:400 1em var(--sans)}
+.search input::placeholder{color:var(--vino-suave)}
+.search svg{position:absolute;left:1em;top:50%;transform:translateY(-50%);width:1.3em;height:1.3em;stroke:var(--vino);fill:none;stroke-width:2}
+
+/* ---------- categorías ---------- */
+.cats{background:var(--vino-hondo);padding:.9em 0;position:sticky;top:0;z-index:20}
+.cats .wrap{display:flex;gap:.6em;flex-wrap:wrap;align-items:center}
+.cats .sep{width:1px;align-self:stretch;background:var(--vino-suave);margin:0 .3em}
+.chip{min-height:2.6em;padding:.3em 1.1em;border-radius:999px;border:1.5px solid var(--rosa-prof);background:transparent;color:var(--crema);
+  font:500 .95em var(--sans);cursor:pointer}
+.chip:hover{border-color:var(--rosa)}
+.chip[aria-pressed=true]{background:var(--crema);color:var(--vino);border-color:var(--crema);font-weight:600}
+
+/* ---------- portada compacta ---------- */
+.hero{padding:3.2em 0 2.6em}
+.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:3em;align-items:center}
+.hero h1{font-size:3.7em;margin-bottom:.3em}
+.hero .acts{display:flex;gap:.8em;flex-wrap:wrap;margin-top:1.6em}
+.facts{list-style:none;padding:0;display:grid;gap:.9em}
+.facts li{display:flex;gap:.9em;align-items:flex-start;background:var(--vino-hondo);border-radius:14px;padding:1em 1.1em}
+.facts .ico{width:1.7em;height:1.7em;color:var(--rosa);margin-top:.1em}
+.facts b{display:block;font-size:1.05em}
+.facts span{opacity:.92;font-size:.95em}
+
+/* ---------- catálogo ---------- */
+.catalog{padding:3em 0;background:var(--vino)}
+.tools{display:flex;justify-content:space-between;align-items:center;gap:1em;flex-wrap:wrap;margin:.6em 0 1.4em}
+.count{font-size:1em;opacity:.95}
+.sort{display:flex;align-items:center;gap:.6em}
+.sort select{min-height:2.8em;border-radius:10px;border:2px solid var(--rosa-prof);background:var(--crema);color:var(--vino);padding:.3em .8em;font:500 1em var(--sans)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3em}
+.card{background:var(--crema);color:var(--vino);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card .ph{aspect-ratio:1/1;background:color-mix(in srgb,var(--rosa) 45%,var(--crema));display:flex;align-items:center;justify-content:center;position:relative}
+.card .ph svg{width:32%;opacity:.55}
+.card .ph small{position:absolute;bottom:.6em;left:0;right:0;text-align:center;font-size:.72em;letter-spacing:.1em;text-transform:uppercase;color:var(--vino-suave)}
+.card .bd{padding:1em 1.1em 1.1em;display:flex;flex-direction:column;gap:.25em;flex:1}
+.card .br{font-size:.8em;letter-spacing:.14em;text-transform:uppercase;color:var(--vino-suave);font-weight:600}
+.card h3{font-size:1.5em;line-height:1.1}
+.card .tg{font-size:.9em;color:var(--vino-suave)}
+.card .pr{font:700 1.35em var(--sans);margin-top:.4em}
+.card .btn{margin-top:auto;background:var(--vino);color:var(--crema);border-color:var(--vino);width:100%;margin-top:.8em}
+.card .btn:hover{background:var(--vino-suave);border-color:var(--vino-suave)}
+.empty{display:none;padding:2em;border:2px dashed var(--rosa-prof);border-radius:14px;text-align:center}
+.empty.on{display:block}
+.more{text-align:center;margin-top:1.6em}
+.more[hidden]{display:none}
+
+/* ---------- cómo pedir ---------- */
+.how{background:var(--vino-hondo);padding:3.4em 0}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.3em;margin-top:1.4em}
+.steps li{border:1.5px solid var(--vino-suave);border-radius:14px;padding:1.4em}
+.steps .nm{display:inline-flex;width:2.2em;height:2.2em;border-radius:50%;background:var(--rosa);color:var(--vino);align-items:center;justify-content:center;font:700 1.1em var(--sans);margin-bottom:.7em}
+.steps b{display:block;font-size:1.15em;margin-bottom:.2em}
+
+/* ---------- nosotros ---------- */
+.about{padding:3.6em 0}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3em;align-items:center}
+.about p{margin-bottom:1em;max-width:34em}
+.ph2{aspect-ratio:4/5;border-radius:14px;background:var(--vino-hondo);border:1.5px dashed var(--rosa-prof);display:flex;align-items:center;justify-content:center;
+  text-align:center;padding:1em;font-size:.85em;color:var(--rosa)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:1em}
+
+/* ---------- preguntas ---------- */
+.faq{background:var(--vino-hondo);padding:3.4em 0}
+.faq details{border-bottom:1px solid var(--vino-suave);max-width:48em}
+.faq summary{cursor:pointer;list-style:none;padding:1em 0;font-weight:600;font-size:1.1em;display:flex;justify-content:space-between;gap:1em;min-height:3em;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.5em;color:var(--rosa);line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 0 1.1em;max-width:40em}
+
+/* ---------- contacto ---------- */
+.contact{padding:3.6em 0}
+.contact .cols{display:grid;grid-template-columns:1.1fr .9fr;gap:3em;margin-top:1.4em}
+.clist{list-style:none;padding:0;display:grid;gap:.8em}
+.clist a{display:flex;align-items:center;gap:1em;background:var(--vino-hondo);border-radius:14px;padding:.9em 1.1em;text-decoration:none;min-height:3.6em}
+.clist a:hover{background:var(--vino-suave)}
+.clist .ico{width:1.7em;height:1.7em;color:var(--rosa)}
+.clist small{display:block;opacity:.85;font-size:.85em}
+.clist b{font-size:1.05em;word-break:break-word}
+.info{background:var(--crema);color:var(--vino);border-radius:14px;padding:1.5em}
+.info h3{font-size:1.6em;margin-bottom:.4em}
+.info dt{font-weight:600;margin-top:.8em}
+.info dd{margin:0}
+.ig{display:grid;grid-template-columns:repeat(3,1fr);gap:.5em;margin-top:1.1em}
+.ig div{aspect-ratio:1;background:var(--rosa);border-radius:8px;display:flex;align-items:center;justify-content:center}
+.ig div:nth-child(even){background:var(--vino)}
+.ig div:nth-child(3n){background:color-mix(in srgb,var(--rosa) 45%,var(--crema))}
+.ig svg{width:35%;opacity:.6}
+.info .note{font-size:.8em;margin-top:.6em;color:var(--vino-suave)}
+
+/* ---------- pie ---------- */
+footer{background:var(--vino-hondo);padding:2.4em 0 5.5em;border-top:1px solid var(--vino-suave)}
+footer .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2em}
+footer h3{font:600 .9em var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--rosa);margin-bottom:.6em}
+footer a{display:block;text-decoration:none;padding:.3em 0;min-height:2.2em}
+footer a:hover{text-decoration:underline}
+footer .legal{grid-column:1/-1;border-top:1px solid var(--vino-suave);padding-top:1em;font-size:.82em;opacity:.9}
+
+/* ---------- WhatsApp flotante ---------- */
+.fab{position:sticky;bottom:1em;z-index:60;display:flex;justify-content:space-between;gap:.8em;padding:0 1.2em;height:0;pointer-events:none}
+.fab a{pointer-events:auto;position:relative;top:-4.4em;display:inline-flex;align-items:center;gap:.6em;min-height:3.4em;padding:.5em 1.4em;border-radius:999px;
+  background:var(--rosa);color:var(--vino);font-weight:600;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+.fab a:hover{background:var(--crema)}
+
+
+/* ---------- entrega ---------- */
+.badge{display:inline-flex;align-items:center;gap:.5em;background:var(--rosa);color:var(--vino);font-weight:600;border-radius:999px;padding:.35em 1.1em .35em .8em;margin-bottom:1.1em;font-size:.95em}
+.badge .ico{width:1.3em;height:1.3em}
+.util .dl{font-weight:600;color:var(--rosa);display:inline-flex;align-items:center;gap:.4em}
+.hero .facts li:first-child{background:var(--rosa);color:var(--vino)}
+.hero .facts li:first-child .ico{color:var(--vino)}
+.card .dv{display:flex;align-items:center;gap:.4em;font-size:.85em;font-weight:500;margin-top:.15em}
+.card .dv .ico{width:1.2em;height:1.2em;color:var(--rosa-prof)}
+.card .alt{display:block;text-align:center;font-size:.88em;color:var(--vino);padding:.5em 0 0;min-height:2.6em}
+
+/* ---------- pedido (carrito / proforma) ---------- */
+.hr{display:flex;gap:.7em;flex-wrap:wrap;justify-self:end}
+.cartbtn .num{background:var(--rosa);color:var(--vino);border-radius:999px;min-width:1.7em;height:1.7em;display:inline-flex;align-items:center;justify-content:center;font-size:.85em;font-weight:700}
+.qty{display:flex;align-items:center;justify-content:space-between;gap:.4em;margin-top:.8em;background:var(--vino);color:var(--crema);border-radius:999px;padding:.25em}
+.qty button{width:2.7em;height:2.7em;border-radius:50%;border:0;background:var(--crema);color:var(--vino);font:700 1.2em var(--sans);cursor:pointer}
+.qty button:hover{background:var(--rosa)}
+.qty output{font-weight:600;text-align:center;flex:1;font-size:.95em}
+.fab .cp{pointer-events:auto;position:relative;top:-4.4em;display:inline-flex;align-items:center;gap:.6em;min-height:3.4em;padding:.5em 1.3em;border-radius:999px;
+  background:var(--vino-hondo);color:var(--crema);border:2px solid var(--rosa);font:600 1em var(--sans);cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+.fab .cp[hidden]{display:none}
+.fab a{margin-left:auto}
+
+.ov{position:fixed;inset:0;background:rgba(20,6,10,.65);z-index:300;display:none}
+.ov.on{display:block}
+.dr{position:fixed;top:0;right:0;bottom:0;width:min(30em,100%);background:var(--crema);color:var(--vino);z-index:301;display:flex;flex-direction:column;
+  transform:translateX(100%);visibility:hidden;transition:transform .25s,visibility .25s;font-family:var(--sans);font-size:18px;line-height:1.5;overflow-y:auto;overscroll-behavior:contain}
+.dr.on{transform:none;visibility:visible}
+.dr *{box-sizing:border-box}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:1em 1.2em;border-bottom:1px solid #D9BFB3;position:sticky;top:0;z-index:2;background:var(--crema);flex:none}
+.dh h2{font:600 1.8em var(--serif);margin:0}
+.x{min-height:2.8em;min-width:2.8em;border-radius:50%;border:2px solid var(--vino);background:transparent;color:var(--vino);font:600 1.1em var(--sans);cursor:pointer}
+.db{flex:1 0 auto;padding:.4em 1.2em 1em}
+.li{display:grid;grid-template-columns:1fr auto;gap:.2em 1em;padding:.9em 0;border-bottom:1px solid #D9BFB3}
+.li small{display:block;color:var(--vino-suave)}
+.li .lt{font-weight:700;text-align:right}
+.li .ctl{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:.6em}
+.li .qty{margin:0;width:10em}
+.rm{background:none;border:0;color:var(--vino);text-decoration:underline;font:500 .95em var(--sans);min-height:2.6em;cursor:pointer}
+.df{flex:none;padding:1em 1.2em 1.4em;border-top:2px solid var(--vino);background:#FBF1EB}
+.tot{display:flex;justify-content:space-between;font-size:1.4em;font-weight:700}
+.df .nt{font-size:.82em;color:var(--vino-suave);margin:.3em 0 .6em}
+.df label{display:block;font-weight:600;font-size:.9em;margin-top:.5em}
+.df input{width:100%;min-height:2.8em;border-radius:10px;border:2px solid var(--rosa-prof);padding:.3em .8em;font:400 1em var(--sans);background:#fff;color:var(--vino)}
+.dr .btn{color:var(--vino);border-color:var(--vino)}
+.dr .btn.main{background:var(--vino);border-color:var(--vino);color:var(--crema)}
+.dr .btn.main:hover{background:var(--vino-suave);border-color:var(--vino-suave)}
+.df .btn.main{width:100%;margin-top:.9em}
+.vac{display:block;margin:.4em auto 0}
+.pv{margin-top:.6em;font-size:.88em}
+.pv summary{cursor:pointer;min-height:2.6em;display:flex;align-items:center;text-decoration:underline}
+.pv pre{white-space:pre-wrap;font:400 .9em/1.4 var(--sans);background:#fff;border-radius:10px;padding:.8em;overflow-wrap:anywhere}
+.mt{text-align:center;padding:2em 0}
+
+
+/* ---------- tarjetas clicables ---------- */
+.card{cursor:pointer}
+.card button,.card a{cursor:pointer}
+.ttl{background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.ttl:hover{text-decoration:underline}
+.card .alt{background:none;border:0;width:100%;font-family:var(--sans);text-decoration:underline;color:var(--vino);cursor:pointer}
+.dr :focus-visible,.dt :focus-visible{outline-color:var(--vino)}
+
+/* ---------- ficha de perfume ---------- */
+.ov2{position:fixed;inset:0;background:rgba(20,6,10,.7);z-index:310;display:none}
+.ov2.on{display:block}
+.dt{position:fixed;top:0;right:0;bottom:0;width:min(64em,100%);background:var(--crema);color:var(--vino);z-index:311;
+  transform:translateX(100%);visibility:hidden;transition:transform .25s,visibility .25s;font-family:var(--sans);font-size:18px;line-height:1.5;
+  overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;container-type:inline-size;container-name:dt}
+.dt.on{transform:none;visibility:visible}
+.dt[data-v=tablet]{width:min(780px,100%)}
+.dt[data-v=mobile]{width:min(390px,100%)}
+.dt *{box-sizing:border-box}
+.dth{position:sticky;top:0;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:.6em;flex-wrap:wrap;padding:.8em 1.2em;background:var(--crema);border-bottom:1px solid #D9BFB3}
+.dt .btn{color:var(--vino);border-color:var(--vino);min-height:3em}
+.dt .btn:hover{background:rgba(74,31,43,.1)}
+.dt .btn.main{background:var(--vino);color:var(--crema)}
+.dt .btn.main:hover{background:var(--vino-suave);border-color:var(--vino-suave)}
+.dt .cartbtn .num{background:var(--vino);color:var(--crema)}
+.dtb{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:2em;padding:1.6em 1.4em 2.6em;align-items:start}
+.dtp .ph{aspect-ratio:1/1;background:color-mix(in srgb,var(--rosa) 55%,var(--crema));border-radius:16px;position:relative;display:flex;align-items:center;justify-content:center}
+.dtp .ph>svg{width:30%;opacity:.55}
+.dtp .ph small{position:absolute;bottom:.8em;left:0;right:0;text-align:center;font-size:.75em;letter-spacing:.1em;text-transform:uppercase;color:var(--vino-suave)}
+.seal{z-index:2;border:1.5px solid var(--rosa);position:absolute;top:.8em;left:.8em;display:inline-flex;align-items:center;gap:.4em;background:var(--vino);color:var(--crema);border-radius:999px;padding:.35em .9em .35em .6em;font-weight:600;font-size:.85em}
+.seal .ico{width:1.2em;height:1.2em}
+.dti .br{font-size:.85em;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--vino-suave)}
+.dti h2{font:600 2.4em/1.05 var(--serif);margin:.15em 0 .4em}
+.dti h3{font:600 1.5em var(--serif);margin:.9em 0 .2em}
+.tags{display:flex;gap:.5em;flex-wrap:wrap;margin-bottom:1em}
+.tag{background:var(--vino);color:var(--crema);border-radius:999px;padding:.25em .9em;font-size:.9em;font-weight:500}
+.tag:nth-child(2){background:transparent;color:var(--vino);border:1.5px solid var(--vino)}
+.szs{border:0;padding:0;margin:0 0 1em}
+.szs legend{padding:0;margin-bottom:.4em;font-weight:600}
+.szr{display:flex;gap:.6em;flex-wrap:wrap}
+.sz{position:relative;display:block}
+.sz input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.sz span{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:3.2em;min-width:6.5em;padding:.3em 1em;border:2px solid var(--vino);border-radius:12px}
+.sz small{font-size:.85em;color:var(--vino-suave)}
+.sz input:checked+span{background:var(--vino);color:var(--crema)}
+.sz input:checked+span small{color:var(--crema)}
+.sz input:focus-visible+span{outline:3px solid var(--vino);outline-offset:3px}
+.one{margin-bottom:.6em}
+.prow{display:flex;align-items:baseline;gap:.6em;margin:.4em 0}
+.big{font:700 2.2em/1 var(--sans)}
+.av,.dvl{display:flex;align-items:center;gap:.5em;margin:.3em 0}
+.av{font-weight:600}
+.av .ico,.dvl .ico{width:1.3em;height:1.3em;flex:none}
+.nts{display:grid;grid-template-columns:repeat(3,1fr);gap:.8em;margin:.4em 0 1.2em}
+.nts div{background:#FBF1EB;border-radius:12px;padding:.7em .9em}
+.nts dt{font-size:.78em;letter-spacing:.12em;text-transform:uppercase;color:var(--vino-suave);font-weight:600}
+.nts dd{margin:.15em 0 0;overflow-wrap:anywhere}
+.buy{display:grid;gap:.7em;border-top:2px solid var(--vino);padding-top:1em}
+.qrow{display:flex;align-items:center;justify-content:space-between;gap:1em;flex-wrap:wrap}
+.qrow .qty{margin:0;width:11em}
+.buy .btn{width:100%}
+.buy [hidden]{display:none}
+.okm{font-weight:600;min-height:1.5em;overflow-wrap:anywhere}
+@container dt (max-width:700px){
+  .dtb{grid-template-columns:1fr;gap:1.2em;padding:1.1em 1em 2em}
+  .nts{grid-template-columns:1fr}
+  .dti h2{font-size:2em}
+  .big{font-size:1.9em}
+}
+
+
+/* ---------- barra de vistas compacta ---------- */
+.mk{justify-content:flex-end;padding:6px 12px;gap:6px;border-bottom:2px solid var(--rosa);font-size:13px}
+.mk button{padding:6px 12px}
+/* ---------- sobre nosotros ---------- */
+.quote{font:600 1.9em/1.15 var(--serif);color:var(--rosa);margin-bottom:.7em;max-width:20em}
+.vals{list-style:none;padding:0;display:grid;gap:.8em}
+.vals li{background:var(--vino-hondo);border-radius:14px;padding:1em 1.2em}
+.vals b{display:block;font-size:1.1em;color:var(--rosa)}
+.info .btn{color:var(--vino);border-color:var(--vino)}
+.info .btn:hover{background:rgba(74,31,43,.1)}
+.hint{font-size:.85em;color:var(--vino-suave);margin-top:.5em}
+.dt .hint{margin:0;text-align:center}
+/* ---------- fotos de producto (opcionales) ---------- */
+.card .ph.has,.dtp .ph.has{background:var(--crema)}
+.pi{position:absolute;inset:.55em;overflow:hidden;border-radius:10px;background:var(--vino);z-index:1}
+.pi img{width:100%;height:100%;object-fit:cover}
+.card .ph.has,.dtp .ph.has{aspect-ratio:4/5}
+.dtp .pi{inset:.7em;border-radius:12px}
+.phc{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.phc svg{width:30%;opacity:.55}
+.phc small{position:absolute;bottom:.8em;left:0;right:0;text-align:center;font-size:.75em;letter-spacing:.1em;text-transform:uppercase;color:var(--vino-suave)}
+.tag:nth-child(n+2){background:transparent;color:var(--vino);border:1.5px solid var(--vino)}
+
+
+/* ---------- filtros ---------- */
+.cats{position:static}
+.cats .wrap{flex-direction:column;align-items:flex-start;gap:.7em}
+.frow{display:flex;gap:.6em;flex-wrap:wrap;align-items:center}
+.flab{font-weight:600;font-size:.9em;color:var(--rosa);min-width:5.6em}
+.cl{display:flex;gap:.8em;align-items:center;flex-wrap:wrap}
+.card .ar{font-size:.9em;color:var(--vino-suave)}
+.dsc{margin:.2em 0 1em;max-width:36em}
+.ar2{margin:0 0 .6em;font-size:.95em;color:var(--vino-suave)}
+.nts{grid-template-columns:repeat(auto-fit,minmax(9em,1fr))}
+@container dt (max-width:700px){.nts{grid-template-columns:1fr}}
+@container (max-width: 800px){.flab{min-width:100%}}
+
+
+.ask{margin-top:2em;background:var(--vino-hondo);border:1.5px solid var(--vino-suave);border-radius:14px;padding:1.4em;display:flex;gap:1em 2em;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.ask h3{font:600 1.6em/1.1 var(--serif);margin-bottom:.2em}
+.ask p{max-width:32em}
+.ask .ab{display:flex;gap:.7em;flex-wrap:wrap}
+/* ---------- tarjetas compactas (más perfumes por pantalla) ---------- */
+.grid{grid-template-columns:repeat(5,1fr);gap:1em}
+.card{font-size:.9em}
+.card .bd{padding:.7em .8em .8em;gap:.15em}
+.card h3{font-size:1.35em;min-height:2.2em}
+.ttl{display:block;width:100%}
+.card .tg,.card .tg2,.card .ar{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:1.55em}
+.card .tg2{font-size:.9em;color:var(--vino-suave)}
+.card .btn{min-height:2.7em;padding:.4em .8em;margin-top:.5em;font-size:.95em}
+.card .qty{margin-top:.5em;min-height:2.7em;padding:.2em .25em}
+.card .qty button{width:2.3em;height:2.3em}
+.card .pr{font-size:1.2em;margin-top:auto;padding-top:.3em}
+.card .alt{min-height:2.2em;padding:.2em 0 0}
+.card .dv{display:none}
+.card .pi{inset:.4em}
+.fab a,.fab .cp{min-height:3em;padding:.4em 1.1em;font-size:.92em}
+@container (max-width:1180px){.grid{grid-template-columns:repeat(4,1fr)}}
+@container (max-width:940px){.grid{grid-template-columns:repeat(3,1fr)}}
+@container (max-width:700px){.grid{grid-template-columns:repeat(2,1fr);gap:.7em}}
+@container (max-width:560px){.card .ar{display:none}.card .tg{font-size:.85em}.card h3{font-size:1.2em}}
+/* ficha: foto acotada y acciones a la vista */
+.dt{width:min(58em,100%)}
+.dtb{grid-template-columns:minmax(0,24em) minmax(0,1fr);gap:1.6em}
+.dtp{position:sticky;top:5em}
+.dth{padding:.5em 1.2em}
+.dt .btn{min-height:2.7em}
+.dti h2{font-size:2.1em}
+@container dt (max-width:700px){.dtb{grid-template-columns:1fr;gap:1.2em;padding:1.1em 1em 2em}.dtp{position:static;max-width:17em;margin:0 auto;width:100%}.dti h2{font-size:2em}}
+.sort label{white-space:nowrap}
+@container dt (max-width:460px){.dth .btn{font-size:.88em;padding:.35em .9em}.dth{gap:.4em;padding:.5em .8em}}
+
+/* ---------- adaptativo (sigue el ancho del sitio) ---------- */
+@container (max-width: 1000px){
+  .hero h1{font-size:3.1em}
+}
+@container (max-width: 800px){
+  .wrap{padding-left:1.4em;padding-right:1.4em}
+  header.top .wrap{grid-template-columns:1fr;gap:.9em;justify-items:start}
+  .search{max-width:none}
+  .hero .wrap,.about .wrap,.contact .cols,footer .wrap{grid-template-columns:1fr;gap:1.6em}
+  .steps{grid-template-columns:1fr}
+  h2{font-size:1.9em}.hero h1{font-size:2.6em}
+  .cats{position:static}.cats .sep{display:none}
+}
+@container (max-width: 480px){
+  .util .hm{display:none}
+  .fab a span{display:none}
+  .fab a{padding:.4em .8em}
+}
+</style>
+</head>
+<body>
+
+<div class="mk" role="group" aria-label="Cambiar vista de la página">
+  <span>Vista</span>
+  <button data-v="" aria-pressed="true">Escritorio</button>
+  <button data-v="tablet" aria-pressed="false">Tablet</button>
+  <button data-v="mobile" aria-pressed="false">Móvil</button>
+</div>
+
+<div class="stage">
+<div class="site" id="site">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="iso" viewBox="-30 -2 60 86">
+      <g fill="none" stroke="#F0DCD2" stroke-width="2.6" stroke-linejoin="round">
+        <rect x="-11" y="0" width="22" height="9" rx="2" fill="#D9A79A" stroke="none"/>
+        <path d="M-7 9 V22 M7 9 V22"/><rect x="-26" y="22" width="52" height="58" rx="10"/>
+        <path d="M-12 36 Q12 48 12 66 Q-12 54 -12 36 Z" fill="#D9A79A" stroke="none"/>
+        <path d="M-12 36 V66 M12 36 V66"/>
+      </g>
+    </symbol>
+    <symbol id="iso-v" viewBox="-30 -2 60 86">
+      <g fill="none" stroke="#4A1F2B" stroke-width="2.6" stroke-linejoin="round">
+        <rect x="-11" y="0" width="22" height="9" rx="2" fill="#B97A74" stroke="none"/>
+        <path d="M-7 9 V22 M7 9 V22"/><rect x="-26" y="22" width="52" height="58" rx="10"/>
+        <path d="M-12 36 Q12 48 12 66 Q-12 54 -12 36 Z" fill="#B97A74" stroke="none"/>
+        <path d="M-12 36 V66 M12 36 V66"/>
+      </g>
+    </symbol>
+    <!-- íconos genéricos de línea (reemplazar por los oficiales de cada red al construir) -->
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.3 19z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1.2-1.6-2.2-1-1 .9c-1.2-.5-2-1.300-2.500-2.500l.9-1-1-2.200z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M13.500 20v-7h2.300l.4-2.700h-2.700V8.800c0-.8.300-1.300 1.400-1.300h1.400V5.200c-.3 0-1.100-.1-2-.1-2.100 0-3.500 1.200-3.500 3.500v1.700H8.500V13h2.300v7"/></symbol>
+    <symbol id="i-tt" viewBox="0 0 24 24"><path d="M14 4v10.500a3.500 3.500 0 1 1-3.500-3.500"/><path d="M14 4c.3 2.300 1.800 3.800 4 4"/></symbol>
+    <symbol id="i-ok" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.500l3 3 5-6"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H10l-4 3.500V16H4z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.500"/></symbol>
+    <symbol id="i-find" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.500" r="1.800"/><circle cx="17" cy="17.500" r="1.800"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.500l2 11h10l2-8H7"/><circle cx="9" cy="19" r="1.500"/><circle cx="17" cy="19" r="1.500"/></symbol>
+  </defs>
+</svg>
+
+<noscript><div style="background:#F0DCD2;color:#4A1F2B;padding:1em 1.4em;font:500 16px/1.5 system-ui,sans-serif">Para ver el catálogo y armar tu pedido, abre esta página directamente en tu navegador (Chrome o Safari). Mientras tanto puedes escribirnos por <a href="https://wa.me/message/B36CFPFLDBFHO1">WhatsApp</a> o <a href="https://www.instagram.com/newtparfumcr">Instagram</a>.</div></noscript>
+<a class="skip" href="#catalogo">Saltar al catálogo</a>
+
+<!-- Barra superior: contacto rápido + tamaño de letra -->
+<div class="util">
+  <div class="wrap">
+    <div class="lt">
+      <span class="dl"><svg class="ico"><use href="#i-truck"/></svg>Entregas en la GAM</span>
+      <a href="https://wa.me/message/B36CFPFLDBFHO1"><svg class="ico"><use href="#i-wa"/></svg>WhatsApp Business</a>
+      <a class="hm" href="mailto:newtparfum@gmail.com"><svg class="ico"><use href="#i-mail"/></svg>newtparfum@gmail.com</a>
+    </div>
+    <div class="tsz" role="group" aria-label="Tamaño de letra">
+      <span>Tamaño de letra</span>
+      <button id="fm" aria-label="Reducir letra">A−</button>
+      <button id="fp" aria-label="Aumentar letra">A+</button>
+    </div>
+  </div>
+</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Newt Parfum, inicio">
+      <svg viewBox="0 0 60 86" aria-hidden="true"><use href="#iso"/></svg>
+      <span><span class="n">NEWT</span><span class="p">PARFUM</span></span>
+    </a>
+    <form class="search" role="search" onsubmit="return false">
+      <label class="sr" for="q">Buscar perfume o marca</label>
+      <svg aria-hidden="true"><use href="#i-find"/></svg>
+      <input id="q" type="search" placeholder="Buscar perfume o marca" autocomplete="off">
+    </form>
+    <div class="hr">
+      <button class="btn cartbtn" type="button" data-open-cart aria-label="Abrir mi pedido"><svg><use href="#i-cart"/></svg>Mi pedido <span class="num" id="hn">0</span></button>
+      <a class="btn main" href="https://wa.me/message/B36CFPFLDBFHO1"><svg><use href="#i-wa"/></svg>Escríbenos</a>
+    </div>
+  </div>
+</header>
+
+<!-- Categorías (filtran el catálogo; 1 clic) -->
+<nav class="cats" aria-label="Filtros del catálogo">
+  <div class="wrap">
+    <div class="frow" id="chips"><span class="flab">Categoría</span>
+      <button class="chip" data-f="" aria-pressed="true">Todos</button>
+      <span class="sep" aria-hidden="true"></span>
+      <button class="chip" data-f="Masculino" aria-pressed="false">Masculinos</button>
+      <button class="chip" data-f="Femenino" aria-pressed="false">Femeninos</button>
+      <button class="chip" data-f="Unisex" aria-pressed="false">Unisex</button>
+      <span class="sep" aria-hidden="true"></span>
+      <button class="chip" data-f="Diseñador" aria-pressed="false">Diseñador</button>
+      <button class="chip" data-f="Árabe" aria-pressed="false">Árabes</button>
+    </div>
+    <div class="frow" id="kchips"><span class="flab">Producto</span>
+      <button class="chip" data-k="" aria-pressed="true">Todos</button>
+      <button class="chip" data-k="Perfume" aria-pressed="false">Perfumes</button>
+      <button class="chip" data-k="Set" aria-pressed="false">Sets</button>
+      <button class="chip" data-k="Body" aria-pressed="false">Body mist y cremas</button>
+      <button class="chip" data-k="Tester" aria-pressed="false">Testers</button>
+    </div>
+    <div class="frow" id="achips"><span class="flab">Aroma</span></div>
+  </div>
+</nav>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+    <div>
+      <span class="badge"><svg class="ico"><use href="#i-truck"/></svg>Entregas en la GAM</span>
+      <h1 id="h1">Perfumes 100 % originales en Costa Rica</h1>
+      <p class="lead">Perfumes de diseñador y árabes para hombre, mujer y unisex. Arma tu pedido, mira el total y envíanos tu proforma por WhatsApp.</p>
+      <div class="acts">
+        <a class="btn main" href="#catalogo">Ver el catálogo</a>
+        <a class="btn" href="https://wa.me/message/B36CFPFLDBFHO1"><svg><use href="#i-wa"/></svg>Que me ayuden a elegir</a>
+      </div>
+    </div>
+    <ul class="facts">
+      <li><svg class="ico"><use href="#i-truck"/></svg><div><b>Entregas en la GAM</b><span>Llevamos tu pedido dentro del Gran Área Metropolitana.</span></div></li>
+      <li><svg class="ico"><use href="#i-ok"/></svg><div><b>Siempre originales</b><span>Vendemos solo perfumes auténticos.</span></div></li>
+      <li><svg class="ico"><use href="#i-chat"/></svg><div><b>Sin pagar en la página</b><span>Armas tu proforma y la confirmamos contigo por WhatsApp.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="catalog" id="catalogo" aria-labelledby="hc">
+  <div class="wrap">
+    <h2 id="hc">Catálogo</h2>
+    <div class="tools">
+      <div class="cl"><p class="count" id="count" aria-live="polite"></p><button class="chip" id="clrf" type="button" hidden>Quitar filtros</button></div>
+      <div class="sort"><label for="s">Ordenar por</label>
+        <select id="s"><option value="o">Destacados</option><option value="n">Nombre (A–Z)</option><option value="a">Precio: menor a mayor</option><option value="d">Precio: mayor a menor</option></select>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="more"><button class="btn main" id="more" type="button" hidden>Ver más productos</button></div>
+    <div class="empty" id="empty"><p><b>No encontramos perfumes con esos filtros.</b></p><p>Prueba quitando alguno, o consúltanos por WhatsApp o Instagram y lo buscamos por ti.</p>
+      <p style="margin-top:1em;display:flex;gap:.7em;flex-wrap:wrap;justify-content:center"><button class="btn" id="eclr" type="button">Quitar filtros</button><a class="btn main" href="https://wa.me/message/B36CFPFLDBFHO1"><svg><use href="#i-wa"/></svg>WhatsApp</a><a class="btn" href="https://www.instagram.com/newtparfumcr"><svg><use href="#i-ig"/></svg>Instagram</a></p></div>
+    <div class="ask">
+      <div><h3>¿No encuentras el perfume que buscas?</h3><p>Consúltanos por WhatsApp o Instagram y te decimos si podemos conseguirlo.</p></div>
+      <div class="ab"><a class="btn main" id="askwa" href="https://wa.me/message/B36CFPFLDBFHO1"><svg><use href="#i-wa"/></svg>Escribir por WhatsApp</a><a class="btn" href="https://www.instagram.com/newtparfumcr"><svg><use href="#i-ig"/></svg>Ver Instagram</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="how" aria-labelledby="hh">
+  <div class="wrap">
+    <h2 id="hh">Cómo pedir</h2>
+    <ol class="steps">
+      <li><span class="nm">1</span><b>Elige tus perfumes</b>Toca “Agregar al pedido” y escoge cuántos quieres.</li>
+      <li><span class="nm">2</span><b>Mira tu proforma</b>Ves el total y la envías por WhatsApp con un toque.</li>
+      <li><span class="nm">3</span><b>Entregamos en la GAM</b>Confirmamos disponibilidad, pago y entrega contigo.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="about" id="nosotros" aria-labelledby="ha">
+  <div class="wrap">
+    <div>
+      <h2 id="ha">Sobre nosotros</h2>
+      <p class="quote">Newt nació de un sueño compartido: tener nuestra propia empresa.</p>
+      <p>Somos Deyvin y Kendall. Emprender con Newt Parfum es nuestra forma de crecer y desarrollarnos, como personas y como equipo, haciendo realidad algo que soñábamos desde hace tiempo.</p>
+      <p>Elegimos las fragancias porque un perfume es parte de cómo te sientes y de cómo te recuerdan. Por eso vendemos solo perfumes 100 % originales, con factura y el respaldo de nuestro proveedor, y te atendemos personalmente de principio a fin.</p>
+    </div>
+    <ul class="vals">
+      <li><b>Autenticidad</b><span>Solo perfumes originales, con factura y sello.</span></li>
+      <li><b>Confianza</b><span>Nuestro proveedor responde ante cualquier consulta.</span></li>
+      <li><b>Elegancia</b><span>Fragancias seleccionadas para que te sientas único.</span></li>
+      <li><b>Innovación</b><span>Una forma moderna y fácil de comprar: eliges, armas tu proforma y listo.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="faq" aria-labelledby="hf">
+  <div class="wrap">
+    <h2 id="hf">Preguntas frecuentes</h2>
+    <details open><summary>¿Dónde hacen entregas?</summary><p>Hacemos entregas dentro de la Gran Área Metropolitana (GAM). Cuando recibimos tu pedido por WhatsApp, coordinamos contigo cómo prefieres recibirlo (por ejemplo, por Uber o por Correos de Costa Rica) y te confirmamos el costo del envío.</p></details>
+    <details><summary>¿Los perfumes son originales?</summary><p>Sí, todos son 100 % originales. Contamos con factura y con el sello de cada perfume, y nuestro proveedor responde al 100 % ante cualquier duda o consulta sobre su autenticidad.</p></details>
+    <details><summary>¿Cómo hago mi pedido?</summary><p>Toca “Agregar al pedido” en los perfumes que quieras y abre “Mi pedido”. Ahí ves el total y tocas “Solicitar por WhatsApp”: se abre el chat con tu proforma ya escrita y solo la envías. No pagas en la página.</p></details>
+    <details><summary>¿Cómo puedo pagar?</summary><p>Puedes pagar por SINPE Móvil o transferencia bancaria. Te confirmamos los detalles por WhatsApp al coordinar tu pedido.</p></details>
+    <details><summary>¿Cómo elijo un aroma que me guste?</summary><p>Usa el filtro “Aroma” del catálogo: amaderados, cítricos, florales, dulces y más. En cada perfume verás su descripción y sus notas. Si dudas, escríbenos y te ayudamos a elegir.</p></details>
+  </div>
+</section>
+
+<section class="contact" id="contacto" aria-labelledby="hk">
+  <div class="wrap">
+    <h2 id="hk">Contacto</h2>
+    <p class="lead">Escríbenos por el medio que te quede más cómodo.</p>
+    <div class="cols">
+      <ul class="clist">
+        <li><a href="https://wa.me/message/B36CFPFLDBFHO1"><svg class="ico"><use href="#i-wa"/></svg><span><small>WhatsApp Business</small><b>Escríbenos por WhatsApp</b></span></a></li>
+        <li><a href="mailto:newtparfum@gmail.com"><svg class="ico"><use href="#i-mail"/></svg><span><small>Correo oficial</small><b>newtparfum@gmail.com</b></span></a></li>
+        <li><a href="https://www.instagram.com/newtparfumcr"><svg class="ico"><use href="#i-ig"/></svg><span><small>Instagram</small><b>@newtparfumcr</b></span></a></li>
+      </ul>
+      <div class="info">
+        <h3>Cómo atendemos</h3>
+        <dl>
+          <dt>Pedidos</dt><dd>Por WhatsApp, con tu proforma lista.</dd>
+          <dt>Entrega</dt><dd>Dentro de la GAM.</dd>
+          <dt>Pago</dt><dd>SINPE Móvil o transferencia bancaria.</dd>
+        </dl>
+        <p style="margin-top:1.1em"><a class="btn" href="https://www.instagram.com/newtparfumcr"><svg><use href="#i-ig"/></svg>Síguenos en Instagram</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#" aria-label="Newt Parfum, inicio" style="padding:0">
+        <svg viewBox="0 0 60 86" aria-hidden="true"><use href="#iso"/></svg>
+        <span><span class="n" style="font-size:1.6em">NEWT</span><span class="p">PARFUM</span></span>
+      </a>
+      <p style="margin-top:.8em">Fragancias originales · Costa Rica</p>
+    </div>
+    <div><h3>Ir a</h3><a href="#catalogo">Catálogo</a><a href="#nosotros">Sobre nosotros</a><a href="#contacto">Contacto</a></div>
+    <div><h3>Contacto</h3><a href="https://wa.me/message/B36CFPFLDBFHO1">WhatsApp Business</a><a href="https://www.instagram.com/newtparfumcr">Instagram</a><a href="mailto:newtparfum@gmail.com">Correo</a></div>
+    <p class="legal">© 2026 Newt Parfum. Las marcas mencionadas pertenecen a sus respectivos titulares; Newt Parfum es un revendedor independiente.</p>
+  </div>
+</footer>
+
+<div class="fab"><button class="cp" id="cp" type="button" data-open-cart hidden><svg class="ico"><use href="#i-cart"/></svg><span id="cpt"></span></button><a href="https://wa.me/message/B36CFPFLDBFHO1"><svg class="ico"><use href="#i-wa"/></svg><span>Escríbenos</span></a></div>
+
+</div>
+</div>
+
+<div class="ov" id="ov" data-close></div>
+<aside class="dr" id="dr" role="dialog" aria-modal="true" aria-labelledby="drt">
+  <div class="dh"><h2 id="drt">Mi pedido</h2><button class="x" type="button" data-close aria-label="Cerrar mi pedido">✕</button></div>
+  <div class="db" id="drb"></div>
+  <div class="df" id="drf">
+    <div class="tot"><span>Total</span><span id="tot"></span></div>
+    <p class="nt">Es una proforma, no un cobro: no pagas en la página. Confirmamos disponibilidad y precio por WhatsApp. Entregas dentro de la GAM; el costo del envío lo confirmamos contigo en el chat.</p>
+    <label for="nm">Tu nombre (opcional)</label><input id="nm" autocomplete="name">
+    
+    <a class="btn main" id="send" href="#"><svg><use href="#i-wa"/></svg>Solicitar por WhatsApp</a>
+    <p class="hint" id="sendhelp">Copiamos tu proforma: cuando se abra WhatsApp, pégala en el chat y envíala.</p>
+    <details class="pv"><summary>Ver mi proforma</summary><pre id="pv"></pre></details>
+    <button class="rm vac" type="button" id="clr">Vaciar pedido</button>
+  </div>
+</aside>
+
+<div class="ov2" id="ov2" data-dclose></div>
+<aside class="dt" id="dt" role="dialog" aria-modal="true" aria-labelledby="dtt">
+  <div class="dth">
+    <button class="btn" id="dtback" type="button" data-dclose>← Volver al catálogo</button>
+    <button class="btn cartbtn" type="button" data-open-cart aria-label="Abrir mi pedido"><svg><use href="#i-cart"/></svg>Mi pedido <span class="num" id="hn2">0</span></button>
+  </div>
+  <div class="dtb">
+    <div class="dtp"><div class="ph"><span class="seal"><svg class="ico"><use href="#i-ok"/></svg>100 % original</span><div class="phc" id="dphc"></div></div></div>
+    <div class="dti">
+      <span class="br" id="dbr"></span>
+      <h2 id="dtt"></h2>
+      <div class="tags" id="dtg"></div>
+      <p class="ar2" id="dar"></p>
+      <p class="dsc" id="dds"></p>
+      <div id="dsz"></div>
+      <div class="prow"><span class="big" id="dpr"></span><span id="dps"></span></div>
+      <p class="av" id="dav"></p>
+      <p class="dvl"><svg class="ico"><use href="#i-truck"/></svg><span id="ddv"></span></p>
+      <div id="dnt"></div>
+      <div class="buy">
+        <div class="qrow"><span id="qlab"><b>Cantidad</b></span>
+          <div class="qty" role="group" aria-labelledby="qlab"><button type="button" id="dm" aria-label="Quitar uno">−</button><output id="dq" aria-live="polite">1</output><button type="button" id="dpl" aria-label="Agregar uno">+</button></div></div>
+        <button class="btn main" id="dadd" type="button"></button>
+        <p class="okm" id="dmsg" role="status"></p>
+        <button class="btn" id="dview" type="button" data-open-cart hidden><svg><use href="#i-cart"/></svg>Ver mi pedido</button>
+        <a class="btn" id="dwa" href="#"><svg><use href="#i-wa"/></svg>Pedir solo este por WhatsApp</a>
+        <p class="hint" id="dhint">Copiamos el mensaje: cuando se abra WhatsApp, pégalo en el chat y envíalo.</p>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<script>
+/* ============ CONFIGURACIÓN ============ */
+const WA_LINK="https://wa.me/message/B36CFPFLDBFHO1"; // WhatsApp Business
+const WA_NUM="50689820908"; // los mensajes (proforma y "pedir solo este") salen prellenados. Si se deja vacío, se copia el mensaje y se abre el enlace del negocio
+const waUrl=t=>WA_NUM?`https://wa.me/${WA_NUM}?text=${encodeURIComponent(t)}`:WA_LINK;
+
+/* ============ CATÁLOGO ============
+ t: [público, tipo] · c: concentración · a: familias de aroma · d: descripción · nt: notas {s: salida, c: corazón, f: fondo} (opcionales)
+ sz: tamaños (st: 1 en stock / 0 bajo pedido; x: extra) · img: ruta de foto (opcional, carpeta img/) */
+const P=[
+ {b:"Lattafa",n:"Khamrah",t:["Unisex","Árabe"],c:"EDP",sz:[{ml:100,p:22500,st:1}],a:["Dulce","Especiado","Ámbar"],img:"img/lattafa-khamrah.jpg",
+  d:"Abre con un toque especiado de canela y nuez moscada, y luego pasa a un corazón de dátiles y praliné que le da un carácter goloso. Termina cálido, con vainilla, haba tonka y mirra, y encaja con quien disfruta los aromas dulces y envolventes, para hombre o mujer.",
+  nt:{s:"canela, nuez moscada, bergamota",c:"dátiles, praliné, tuberosa",f:"haba tonka, vainilla, madera de ámbar, benjuí, mirra"}},
+ {b:"Lattafa",n:"Yara Elixir",t:["Femenino","Árabe"],c:"",sz:[{ml:100,p:22500,st:1}],a:["Dulce","Frutal","Floral"],img:"img/lattafa-yara-elixir.jpg",
+  d:"Comienza con fresa, grosella negra y un guiño de postre tostado, y se suaviza con jazmín y flor de naranjo. Cierra cremoso, con caramelo, vainilla y almizcle, para quien busca un perfume femenino goloso y afrutado.",
+  nt:{s:"s'more, fresa, grosella negra",c:"jazmín, flor de naranjo",f:"ámbar, caramelo, vainilla, almizcle"}},
+ {b:"Nautica",n:"Voyage",t:["Masculino","Diseñador"],c:"EDT",sz:[{ml:100,p:12500,st:1}],a:["Fresco","Amaderado"],img:"img/nautica-voyage.jpg",
+  d:"Un aroma fresco y limpio que arranca con manzana y hojas verdes, y sigue con un corazón floral y acuoso de loto y mimosa. Se asienta sobre cedro, musgo de roble y almizcle, y sirve como perfume masculino de uso diario y casual.",
+  nt:{s:"manzana, hojas verdes",c:"loto, mimosa",f:"ámbar, cedro, musgo de roble, almizcle"}},
+ {b:"Armaf",n:"Odyssey Mandarin Sky",t:["Masculino","Árabe"],c:"EDP",sz:[{ml:100,p:19500,st:1}],a:["Cítrico","Dulce"],img:"img/armaf-odyssey-mandarin-sky.jpg",
+  d:"Abre con mandarina y naranja jugosas, con un toque de salvia y azafrán, y luego se vuelve dulce con caramelo y haba tonka. Termina con un fondo amaderado de cedro y vetiver; es una opción alegre y cítrica-dulce para hombre.",
+  nt:{s:"mandarina, naranja, salvia, azafrán",c:"caramelo, tagetes, haba tonka",f:"ambroxan, cedro, vetiver"}},
+ {b:"Lattafa",n:"Yara",t:["Femenino","Árabe"],c:"EDP",sz:[{ml:100,p:18500,st:1}],a:["Dulce","Frutal"],img:"img/lattafa-yara.jpg",
+  d:"Arranca con orquídea, heliotropo y mandarina, y sigue con un corazón de frutas tropicales y un toque goloso. Cierra suave y cremoso con vainilla, almizcle y sándalo, pensado para quien prefiere un perfume femenino dulce y cómodo.",
+  nt:{s:"orquídea, heliotropo, mandarina",c:"acorde gourmand, frutas tropicales",f:"vainilla, almizcle, sándalo"}},
+ {b:"Jesús del Pozo",n:"Halloween Blue Drop",t:["Femenino","Diseñador"],c:"EDT",sz:[{ml:100,p:22500,st:1}],a:["Fresco","Floral","Cítrico"],img:"img/jes-s-del-pozo-halloween-blue-drop.jpg",
+  d:"Un perfume fresco y luminoso que abre con cítricos, manzana y lavanda, y pasa a un corazón floral de jazmín y violeta. Su fondo de ámbar, almizcle y un toque de canela le da calidez; encaja con una mujer que busca un aroma ligero y fresco.",
+  nt:{s:"limón, lima, toronja, manzana, lavanda",c:"jazmín, violeta",f:"ámbar, canela, almizcle, especias"}},
+ {b:"Armaf",n:"Odyssey Candee",t:["Femenino","Árabe"],c:"EDP",sz:[{ml:100,p:18500,st:1}],a:["Frutal","Dulce","Floral"],img:"img/armaf-odyssey-candee.jpg",
+  d:"Abre con fresa, frambuesa y durazno jugosos, y se vuelve goloso con caramelo y un toque floral de jazmín. Cierra con almizcle y ámbar, y combina con una mujer que busca un perfume dulce, divertido y afrutado.",
+  nt:{s:"fresa, frambuesa, bergamota, durazno, geranio",c:"caramelo, jazmín, maracuyá",f:"almizcle, pachulí, ámbar"}},
+ {b:"Montblanc",n:"Legend Spirit",t:["Masculino","Diseñador"],c:"EDT",sz:[{ml:100,p:30500,st:1}],a:["Fresco","Amaderado","Cítrico"],img:"img/montblanc-legend-spirit.jpg",
+  d:"Un aroma fresco y limpio que abre con toronja y bergamota, y sigue con lavanda y cardamomo sobre un fondo de maderas suaves y almizcle. Resulta versátil y elegante, con un lado casual, para un hombre que busca frescura con un toque aromático.",
+  nt:{s:"toronja, bergamota, pimienta rosa",c:"acorde acuático, lavanda, cardamomo",f:"almizcle, maderas blancas, madera cachemira, musgo de roble"}},
+ {b:"Armaf",n:"Odyssey Marshmallow",t:["Femenino","Árabe"],c:"EDP",sz:[{ml:100,p:22500,st:1}],a:["Dulce","Frutal","Floral"],img:"img/armaf-odyssey-marshmallow.jpg",
+  d:"Un perfume goloso que abre fresco con coco, limón y flores blancas, y se llena de malvavisco y frutas rojas en el corazón. Termina cremoso, con vainilla, praliné y mascarpone, y es para quien disfruta de los aromas de postre.",
+  nt:{s:"coco, limón, lirio de los valles, peonía, manzana rosada",c:"malvavisco, albaricoque, durazno, frambuesa, fresa, flor de naranjo",f:"ámbar, praliné, vainilla, almizcle, haba tonka, mascarpone"}},
+ {b:"Rasasi",n:"Hawas Malibu",t:["Masculino","Árabe"],c:"EDP",sz:[{ml:100,p:26500,st:1}],a:["Frutal","Fresco","Dulce"],img:"img/rasasi-hawas-malibu.jpg",
+  d:"Abre con un trío jugoso de piña, naranja y toronja que se siente luminoso y tropical. Luego aparecen la lavanda y el ámbar, y todo se asienta sobre almizcle, pachulí y haba tonka, una combinación fresca y cremosa para quien disfruta los perfumes frutales con algo de carácter.",
+  nt:{s:"toronja, naranja, piña",c:"ámbar, lavanda, iris",f:"cashmeran, almizcle, pachulí, haba tonka"}},
+ {b:"Rasasi",n:"Hawas Ice",t:["Masculino","Árabe"],c:"EDP",sz:[{ml:100,p:26500,st:1}],a:["Frutal","Fresco","Dulce"],img:"img/rasasi-hawas-ice.jpg",
+  d:"Un perfume de aire fresco y frutal que combina manzana y cítricos con un toque marino y de cardamomo. Termina en un fondo suave de ámbar, almizcle y maderas, pensado para quien busca algo limpio y juvenil.",
+  nt:{s:"manzana, bergamota, limón, anís estrellado",c:"notas marinas, acorde helado, azahar, ciruela, cardamomo",f:"ámbar, musgo, almizcle, madera flotada"}},
+ {b:"Montblanc",n:"Starwalker",t:["Masculino","Diseñador"],c:"",sz:[{ml:75,p:22500,st:1}],a:["Amaderado","Especiado"],img:"img/montblanc-starwalker.jpg",
+  d:"Fragancia masculina de carácter amaderado y especiado, con una apertura fresca y cítrica.",
+  nt:{s:"bambú, bergamota, mandarina"}},
+ {b:"Tommy Hilfiger",n:"Tommy Girl",t:["Femenino","Diseñador"],c:"EDT",sz:[{ml:100,p:22500,st:1}],a:["Floral","Fresco","Cítrico"],img:"img/tommy-hilfiger-tommy-girl.jpg",
+  d:"Un floral fresco y chispeante que combina frutas ácidas y cítricos con lirio, madreselva y un toque de menta. Cierra con magnolia y maderas suaves, para quien prefiere un aroma limpio y juvenil de todos los días.",
+  nt:{s:"grosella negra, mandarina, flor de manzano",c:"madreselva, lirio, violeta, menta, toronja, limón, rosa",f:"magnolia, cuero, sándalo, jazmín, cedro"}},
+ {b:"Tommy Hilfiger",n:"Tommy",t:["Masculino","Diseñador"],c:"EDT",sz:[{ml:100,p:22500,st:1}],a:["Fresco","Cítrico","Frutal"],img:"img/tommy-hilfiger-tommy.jpg",
+  d:"Un clásico de los años 90 que abre con menta, lavanda y cítricos, y suma un corazón de manzana verde y arándano rojo. Cierra suave, con ámbar y flor de algodón, para quien busca un aroma fresco y limpio.",
+  nt:{s:"menta, lavanda, bergamota, toronja",c:"manzana verde, arándano rojo, rosa",f:"ámbar, flor de algodón, cactus"}},
+ {b:"Ariana Grande",n:"Sweet Like Candy",t:["Femenino","Diseñador"],c:"EDP",sz:[{ml:100,p:29500,st:1}],a:["Dulce","Frutal","Floral"],img:"img/ariana-grande-sweet-like-candy.jpg",
+  d:"Un aroma dulce y juguetón que abre con mora y pera, y sigue con crema batida, malvavisco y flores blancas. Termina en vainilla suave, ideal para quien disfruta los perfumes golosos y divertidos.",
+  nt:{s:"mora, bergamota, pera",c:"crema batida, malvavisco, grosella negra, jazmín, madreselva, frangipani",f:"vainilla, madera de cachemira"}},
+ {b:"Rayhaan",n:"Aquatica",t:["Masculino","Árabe"],c:"EDP",sz:[{ml:100,p:22500,st:1}],a:["Cítrico","Dulce","Floral"],img:"img/rayhaan-aquatica.jpg",
+  d:"Abre con lima y mandarina, suavizadas por un toque cremoso de coco. Luego aparecen flores blancas y caña de azúcar, y el cierre es cálido, con ron, haba tonka y almizcle.",
+  nt:{s:"lima, leche de coco, bergamota, mandarina",c:"caña de azúcar, jazmín, hibisco, gardenia",f:"almizcle, ron, haba tonka, pachulí"}},
+ {b:"Afnan",n:"9PM Rebel",t:["Masculino","Árabe"],c:"EDP",sz:[{ml:100,p:27500,st:1}],a:["Dulce","Frutal","Amaderado"],img:"img/afnan-9pm-rebel.jpg",
+  d:"Abre frutal y vivo, con mandarina, piña y manzana verde. Después se vuelve más cálido y goloso, con cedro, vainilla y un fondo de caramelo, maderas y almizcle.",
+  nt:{s:"mandarina, piña, manzana verde",c:"cedro, musgo de roble, vainilla",f:"caramelo, maderas secas, ámbar gris, almizcle"}},
+ {b:"Maison Alhambra",n:"Delilah Blanc",t:["Femenino","Árabe"],c:"EDP",sz:[{ml:100,p:18500,st:1}],a:["Cítrico","Floral","Fresco"],img:"img/maison-alhambra-delilah-blanc.jpg",
+  d:"Fragancia femenina, fresca, limpia y delicadamente dulce, con un carácter cítrico-floral y un fondo suave de almizcle y vainilla. Ideal para uso diario y climas cálidos.",
+  nt:{s:"bergamota, mandarina, durazno blanco",c:"flor de azahar, vetiver",f:"almizcle, vainilla"}},
+ {b:"Armaf",n:"Yum Yum",t:["Femenino","Árabe"],c:"EDP",sz:[{ml:100,p:24500,st:1}],a:["Frutal","Floral","Dulce"],img:"img/armaf-yum-yum.jpg",
+  d:"Un perfume juguetón que arranca con frutos rojos, cereza y cítricos, y se vuelve romántico con rosa y flores blancas. Cierra con vainilla, almizcle empolvado y ámbar, un conjunto dulce y afrutado de aire joven.",
+  nt:{s:"frutos rojos silvestres, cereza, naranja, bergamota",c:"rosa, flores blancas, vainilla",f:"notas empolvadas, almizcle, ámbar"}},
+ {b:"Lattafa",n:"Asad",t:["Masculino","Árabe"],c:"EDP",sz:[{ml:100,p:16500,st:1}],a:["Especiado","Ámbar","Dulce"],img:"img/lattafa-asad.jpg",
+  d:"Un aroma cálido y especiado que arranca con pimienta negra, piña y tabaco, y gana carácter con café, pachulí e iris. Se asienta en un fondo envolvente de vainilla, ámbar y resinas, pensado para quien prefiere fragancias intensas y con personalidad.",
+  nt:{s:"pimienta negra, piña, tabaco",c:"pachulí, café, iris",f:"vainilla, ámbar, maderas secas, benjuí, lábdano"}},
+ {b:"Armaf",n:"Club de Nuit Intense Man",t:["Masculino","Árabe"],c:"EDT",sz:[{ml:105,p:19500,st:1}],a:["Cítrico","Frutal","Amaderado"],img:"img/armaf-club-de-nuit-intense-man.jpg",
+  d:"Abre brillante, con limón, piña y manzana, y luego muestra un lado ahumado gracias al abedul, suavizado por jazmín y rosa. Se apoya en un fondo de ámbar gris, almizcle, pachulí y vainilla, un perfil masculino y marcado.",
+  nt:{s:"limón, bergamota, grosella negra, piña, manzana",c:"abedul, jazmín, rosa",f:"ámbar gris, almizcle, pachulí, vainilla"}},
+ {b:"Armaf",n:"Club de Nuit",t:["Femenino","Árabe"],c:"EDP",sz:[{ml:100,p:19500,st:1}],a:["Floral","Frutal"],img:"img/armaf-club-de-nuit.jpg",
+  d:"Una fragancia fresca y afrutada que empieza con cítricos y durazno, y se abre en un ramo de rosa, jazmín y lichi. Termina cálida con vainilla, almizcle y un toque de vetiver y pachulí.",
+  nt:{s:"bergamota, toronja, durazno, naranja",c:"geranio, jazmín, lichi, rosa",f:"pachulí, vainilla, vetiver, almizcle"}},
+ {b:"Emper",n:"Donna Intense",t:["Femenino","Árabe"],c:"EDP",sz:[{ml:100,x:"+ 20 ml",p:17500,st:1}],a:["Floral","Dulce","Ámbar"],img:"img/emper-donna-intense.jpg",
+  d:"Un floral blanco y luminoso, con azahar y cítricos al inicio y un corazón cremoso de jazmín y tuberosa. Se funde en un fondo cálido de vainilla, pachulí y ámbar.",
+  nt:{s:"flor de azahar, bergamota, toronja",c:"jazmín indio, tuberosa",f:"vainilla de Madagascar, pachulí, ámbar, almizcle blanco"}},
+ {b:"Lattafa",n:"Asad Bourbon",t:["Masculino","Árabe"],c:"EDP",sz:[{ml:100,p:22500,st:1}],a:["Especiado","Dulce","Ámbar"],img:"img/lattafa-asad-bourbon.jpg",
+  d:"Comienza con pimienta rosa, lavanda y un toque jugoso de ciruela, y se vuelve más profundo con cacao, davana y nuez moscada. Cierra con vetiver, ámbar y vainilla bourbon, una mezcla cálida entre lo especiado y lo dulce.",
+  nt:{s:"pimienta rosa, lavanda, ciruela mirabel",c:"cacao, davana, nuez moscada",f:"vetiver, vainilla bourbon, ámbar"}},
+ {b:"Afnan",n:"9PM",t:["Masculino","Árabe"],c:"EDP",sz:[{ml:100,p:21500,st:1}],a:["Dulce","Especiado","Ámbar"],img:"img/afnan-9pm.jpg",
+  d:"Abre fresco y especiado, con bergamota, manzana y canela, y pasa a un corazón floral de lirio de los valles y azahar. Se asienta en un fondo dulce y envolvente de vainilla, haba tonka, ámbar y pachulí.",
+  nt:{s:"bergamota, lavandín, canela, manzana",c:"lirio de los valles, flor de azahar",f:"pachulí, ámbar, vainilla, haba tonka"}},
+ {"img":"img/rasasi-hawas-ice-freeze-edp-100ml.png","b":"Rasasi","n":"Hawas Ice Freeze","t":["Masculino","Árabe"],"c":"EDP","sz":[{"ml":100,"p":36500,"st":1}],"a":["Fresco","Cítrico"],"d":"Abre con un golpe helado y cítrico de mandarina, naranja y bergamota, y sigue con jengibre, menta y lirio de los valles, que se sienten chispeantes y limpios. Se asienta en un fondo suave de almizcle, sándalo y ámbar gris. Es refrescante y deportivo, ideal para el verano y para el día a día.","nt":{"s":"mandarina, naranja, bergamota","c":"jengibre, menta, lirio de los valles","f":"almizcle, sándalo, ámbar gris"},"k":"Perfume"},
+ {"img":"img/rasasi-hawas-pink-edp-100ml.png","b":"Rasasi","n":"Hawas Pink","t":["Femenino","Árabe"],"c":"EDP","sz":[{"ml":100,"p":24500,"st":1}],"a":["Dulce","Floral","Especiado"],"d":"Abre con un toque de neroli y especias cálidas como canela y nuez moscada, y pasa a un corazón floral y cremoso de azahar y tuberosa. Termina dulce y envolvente, con algodón de azúcar, vainilla y haba tonka. Es una propuesta golosa y femenina, pensada para salidas y días frescos.","nt":{"s":"neroli, canela, nuez moscada","c":"azahar, tuberosa, malvavisco","f":"algodón de azúcar, vainilla, haba tonka"},"k":"Perfume"},
+ {"img":"img/rasasi-hawas-london-edp-100ml.png","b":"Rasasi","n":"Hawas London","t":["Masculino","Árabe"],"c":"EDP","sz":[{"ml":100,"p":27500,"st":1}],"a":["Ámbar","Floral","Especiado"],"d":"Comienza con un toque especiado de pimienta rosa y azafrán, suavizado por la pera. Después se vuelve floral y resinoso con rosa e incienso, y deja un fondo cálido de maderas claras, ámbar y vainilla. Resulta elegante y acogedor, ideal para la noche o el clima fresco.","nt":{"s":"pimienta rosa, pera, azafrán","c":"rosa, incienso, flores blancas","f":"maderas claras, ámbar, almizcle, vainilla"},"k":"Perfume"},
+ {"img":"img/rasasi-hawas-diva-edp-100ml.png","b":"Rasasi","n":"Hawas Diva","t":["Femenino","Árabe"],"c":"EDP","sz":[{"ml":100,"p":24500,"st":1}],"a":["Frutal","Floral","Dulce"],"d":"Abre jugosa y frutal con frutos rojos, ruibarbo y lichi, y luego muestra un corazón de rosa con incienso y cedro. Cierra suave y cálida con vainilla, ámbar gris y almizcle. Es una opción llamativa y dulce para mujer, pensada para ocasiones especiales.","nt":{"s":"frutos rojos, ruibarbo, lichi","c":"rosa, incienso, cedro","f":"vainilla, ámbar gris, almizcle"},"k":"Perfume"},
+ {"img":"img/rasasi-hawas-verde-edp-100ml.png","b":"Rasasi","n":"Hawas Verde","t":["Masculino","Árabe"],"c":"EDP","sz":[{"ml":100,"p":32500,"st":1}],"a":["Cítrico","Fresco"],"d":"Abre con lima y manzana verde, muy chispeantes, y se apoya en un corazón herbal de romero. Se asienta sobre pachulí y ámbar, con un carácter verde y limpio. Es una opción fresca para el día y el clima cálido.","nt":{"s":"lima, manzana verde","c":"romero","f":"pachulí, ámbar"},"k":"Perfume"},
+ {"img":"img/rasasi-hawas-tropical-edp-100ml.png","b":"Rasasi","n":"Hawas Tropical","t":["Masculino","Árabe"],"c":"EDP","sz":[{"ml":100,"p":28500,"st":1}],"a":["Frutal","Fresco","Dulce"],"d":"Abre con agua de coco, hoja de higuera y un toque de jengibre, y en el corazón mantiene el coco con higo y menta. Termina cremoso con haba tonka, almizcle y sándalo. Es veraniego y relajado, ideal para días de calor y vacaciones.","nt":{"s":"agua de coco, hoja de higuera, jengibre","c":"coco, higo, menta","f":"haba tonka, almizcle, sándalo"},"k":"Perfume"},
+ {"img":"img/rasasi-hawas-elixir-edp-100ml.png","b":"Rasasi","n":"Hawas Elixir","t":["Masculino","Árabe"],"c":"EDP","sz":[{"ml":100,"p":26500,"st":1}],"a":["Dulce","Especiado","Fresco"],"d":"Abre fresco y aromático con menta, bergamota y artemisa, y pronto se vuelve goloso con chocolate negro, lavanda y benjuí. Deja un fondo cremoso de vainilla, haba tonka y almizcle blanco. Resulta cálido y envolvente, pensado para la noche y las estaciones frescas.","nt":{"s":"menta, bergamota, artemisa","c":"chocolate negro, lavanda, benjuí","f":"vainilla, haba tonka, almizcle blanco"},"k":"Perfume"},
+ {"img":"img/rasasi-hawas-edp-100ml.png","b":"Rasasi","n":"Hawas","t":["Masculino","Árabe"],"c":"EDP","sz":[{"ml":100,"p":22500,"st":1}],"a":["Fresco","Frutal","Ámbar"],"d":"Abre fresco y frutal con manzana, bergamota y limón, con un toque de canela, y luego muestra azahar, cardamomo y ciruela con un matiz acuático. Termina ambarado y amaderado, con pachulí, ámbar gris, madera flotante y almizcle. Es el clásico de la línea: versátil, juvenil y fácil para el día a día.","nt":{"s":"manzana, bergamota, limón, canela","c":"azahar, notas acuáticas, cardamomo, ciruela","f":"pachulí, ámbar gris, madera flotante, almizcle"},"k":"Perfume"},
+ {"img":"img/rasasi-hawas-black-edp-100ml.png","b":"Rasasi","n":"Hawas Black","t":["Masculino","Árabe"],"c":"EDP","sz":[{"ml":100,"p":24500,"st":1}],"a":["Amaderado","Cítrico","Fresco"],"d":"Abre con un trío cítrico y frutal de bergamota, piña y pomelo. Su corazón es terroso y floral, con pachulí, cedro y jazmín, y termina con musgo de roble, maderas y ámbar. Tiene un perfil oscuro y masculino, adecuado para la noche.","nt":{"s":"bergamota, piña, pomelo","c":"pachulí, cedro, jazmín","f":"musgo de roble, maderas, ámbar"},"k":"Perfume"},
+ {"img":"img/rasasi-set-hawas-ice.png","b":"Rasasi","n":"Set Hawas Ice","t":["Masculino","Árabe","Set"],"c":"","sz":[{"ml":0,"p":28500,"st":1,"u":"Set de 3 piezas"}],"a":["Fresco","Frutal"],"d":"Set de la línea Hawas Ice de Rasasi, con presentación de regalo. Su aroma es fresco y frutal, con manzana y cítricos al inicio y un fondo suave de ámbar y almizcle. El contenido exacto de las piezas puede variar según la presentación; consúltalo por WhatsApp.","nt":{"s":"manzana, bergamota, limón, anís estrellado","c":"notas marinas, acorde helado, azahar, ciruela, cardamomo","f":"ámbar, musgo, almizcle, madera flotada"},"k":"Set"},
+ {"img":"img/valentino-donna-born-in-roma-intense-edp-100ml.png","b":"Valentino","n":"Donna Born In Roma Intense","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":75500,"st":1}],"a":["Dulce","Floral","Ámbar"],"d":"Abre luminosa con mandarina, bergamota y un acorde de grosella negra, y su corazón se centra en el jazmín en varias facetas. Termina cálida con vainilla y resina de benjuí. Es una opción sensual y envolvente para la noche.","nt":{"s":"mandarina, bergamota, acorde de grosella negra","c":"jazmín sambac, jazmín grandiflorum, té de jazmín","f":"vainilla, benjuí"},"k":"Perfume"},
+ {"img":"img/valentino-uomo-born-in-roma-intense-edp-100ml.png","b":"Valentino","n":"Uomo Born In Roma Intense","t":["Masculino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":66500,"st":1}],"a":["Dulce","Especiado","Ámbar"],"d":"Abre con vainilla, jengibre y cítricos como mandarina y bergamota, y sigue con nuez moscada y lavandín con un toque salino. Termina con vetiver y maderas. Es cálido y elegante, pensado para la noche y el clima fresco.","nt":{"s":"mandarina, jengibre, bergamota, vainilla","c":"nuez moscada, acorde salino, lavandín","f":"vetiver, maderas"},"k":"Perfume"},
+ {"img":"img/valentino-donna-born-in-roma-coral-fantasy-edp-100ml.png","b":"Valentino","n":"Donna Born In Roma Coral Fantasy","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":66500,"st":1}],"a":["Frutal","Floral"],"d":"Abre jugosa con kiwi y naranja, y sigue con un corazón floral de jazmín y rosa con ambrette. Cierra suave con almizcle blanco y cedro. Es fresca y luminosa, ideal para el día y la primavera.","nt":{"s":"kiwi, naranja","c":"jazmín, rosa, ambrette","f":"almizcle blanco, cedro de Texas"},"k":"Perfume"},
+ {"img":"img/valentino-donna-born-in-roma-edp-100ml.png","b":"Valentino","n":"Donna Born In Roma","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":72500,"st":1}],"a":["Floral","Dulce","Frutal"],"d":"Abre con grosella negra y bergamota, y su corazón es una mezcla de jazmines y té de jazmín. Termina cálida con vainilla bourbon, cashmeran y madera de guayaco. Es una opción moderna, femenina y versátil para el día y la noche.","nt":{"s":"grosella negra, bergamota","c":"jazmín grandiflorum, jazmín sambac, té de jazmín","f":"vainilla bourbon, cashmeran, madera de guayaco"},"k":"Perfume"},
+ {"img":"img/valentino-uomo-born-in-roma-coral-fantasy-edt-100ml.png","b":"Valentino","n":"Uomo Born In Roma Coral Fantasy","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":60500,"st":1}],"a":["Frutal","Especiado","Amaderado"],"d":"Abre con manzana roja y cardamomo, y luego muestra salvia y geranio. Cierra con un fondo cálido de tabaco, pachulí y vetiver. Es una opción juvenil y con carácter, apta para el día y para salir.","nt":{"s":"manzana roja, cardamomo","c":"salvia, geranio","f":"tabaco, pachulí, vetiver de Haití"},"k":"Perfume"},
+ {"img":"img/valentino-uomo-born-in-roma-edt-100ml.png","b":"Valentino","n":"Uomo Born In Roma","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":59500,"st":1}],"a":["Amaderado","Especiado","Fresco"],"d":"Abre con hoja de violeta, jengibre y un toque cítrico, y deja un fondo amaderado con vetiver y madera de guayaco. Tiene un aire mineral y especiado que se siente moderno. Es una opción para el día a día y el clima templado.","nt":{"s":"hoja de violeta, jengibre, cedrat","c":"salvia, sal mineral","f":"vetiver, madera de guayaco"},"k":"Perfume"},
+ {"img":"img/armaf-odyssey-bahamas-edp-100ml.png","b":"Armaf","n":"Odyssey Bahamas","t":["Masculino","Árabe"],"c":"EDP","sz":[{"ml":100,"p":19500,"st":1}],"a":["Fresco","Frutal","Dulce"],"d":"Abre con frutas jugosas como melón, pera y manzana, con un toque salino y de algas que evoca el mar. El corazón es acuático, con lirio de agua, y el fondo mezcla almizcle, ámbar, cedro y un matiz dulce. Es una opción veraniega y relajada, pensada para el calor.","nt":{"s":"melón, cantalupo, sal, algas, pera, manzana verde, ciruela","c":"notas acuáticas, lirio de agua, musgo de roble, incienso","f":"almizcle, ámbar, azúcar, cedro"},"k":"Perfume"},
+ {"img":"img/armaf-odyssey-artisto-edp-100ml.png","b":"Armaf","n":"Odyssey Artisto","t":["Masculino","Árabe"],"c":"EDP","sz":[{"ml":100,"p":22500,"st":1}],"a":["Dulce","Especiado","Ámbar"],"d":"Abre con bergamota, notas de frutos secos y salvia, y luego se vuelve cremoso con coco, frutas tropicales y un toque de canela. Cierra dulce con vainilla, ámbar y haba tonka. Es una opción golosa y cálida para hombre, apta para salidas y clima fresco.","nt":{"s":"bergamota, frutos secos, salvia","c":"coco, frutas tropicales, canela","f":"vainilla, ámbar, haba tonka"},"k":"Perfume"},
+ {"img":"img/armaf-odyssey-limoni-edp-100ml.png","b":"Armaf","n":"Odyssey Limoni","t":["Masculino","Árabe"],"c":"EDP","sz":[{"ml":100,"p":17500,"st":1}],"a":["Cítrico","Fresco"],"d":"Abre con una explosión cítrica de limón, naranja dulce, mandarina y bergamota, y luego suma jengibre, azahar y un aire marino. Termina limpio con ámbar, almizcle y té azul. Es luminoso y refrescante, ideal para el verano y el uso diario.","nt":{"s":"limón, naranja dulce, mandarina, bergamota","c":"jengibre, azahar, notas marinas","f":"ámbar, almizcle, té azul"},"k":"Perfume"},
+ {"img":"img/armaf-odyssey-mandarin-sky-elixir-edp-100ml.png","b":"Armaf","n":"Odyssey Mandarin Sky Elixir","t":["Masculino","Árabe"],"c":"EDP","sz":[{"ml":100,"p":22500,"st":1}],"a":["Cítrico","Dulce","Especiado"],"d":"Abre con mandarina y naranja jugosas, con lavanda y un toque de cardamomo, y luego se vuelve dulce con caramelo y haba tonka. Termina con un fondo de vainilla y vetiver. Es una versión más cálida y concentrada de Mandarin Sky, alegre y cítrica-dulce.","nt":{"s":"mandarina, naranja, lavanda, cardamomo","c":"caramelo, haba tonka, pachulí, incienso","f":"vainilla, vetiver"},"k":"Perfume"},
+ {"img":"img/armaf-odyssey-homme-white-edition-edp-100ml.png","b":"Armaf","n":"Odyssey Homme White Edition","t":["Masculino","Árabe"],"c":"EDP","sz":[{"ml":100,"p":22500,"st":1}],"a":["Fresco","Amaderado"],"d":"Una edición blanca, limpia y fresca de la línea Odyssey, de carácter deportivo y versátil. Se siente ligera y cómoda, pensada para el día a día y el clima cálido.","k":"Perfume"},
+ {"img":"img/armaf-odyssey-mega-edp-100ml.png","b":"Armaf","n":"Odyssey Mega","t":["Masculino","Árabe"],"c":"EDP","sz":[{"ml":100,"p":19500,"st":1}],"a":["Fresco","Cítrico","Amaderado"],"d":"Abre con un golpe cítrico y especiado de jengibre, bergamota, naranja, limón y menta, y luego se vuelve verde y frutal con piña, salvia, enebro y geranio. Termina con un fondo suave de almizcle, cedro, haba tonka y vetiver. Es enérgico y fresco, ideal para el día a día.","nt":{"s":"jengibre, bergamota, naranja, limón, menta","c":"piña, salvia, enebro, geranio","f":"almizcle, cedro, haba tonka, vetiver"},"k":"Perfume"},
+ {"img":"img/afnan-9pm-night-out-extrait-de-parfum-extrait-100ml.png","b":"Afnan","n":"9PM Night Out Extrait de Parfum","t":["Masculino","Árabe"],"c":"Extrait","sz":[{"ml":100,"p":34500,"st":1}],"a":["Dulce","Especiado","Amaderado"],"d":"Abre frutal y licoroso con fruta del dragón, bergamota, cognac y manzana, y luego se vuelve cálido y goloso con cardamomo, gamuza, toffee y cedro. Cierra con un fondo dulce y amaderado de haba tonka y pachulí. Pensado para la noche y para quien busca algo intenso y envolvente.","nt":{"s":"fruta del dragón, bergamota, cognac, lavanda, manzana","c":"cardamomo, gamuza, toffee, cedro","f":"haba tonka, pachulí"},"k":"Perfume"},
+ {"img":"img/ariana-grande-thank-u-next-2-0-edp-100ml.png","b":"Ariana Grande","n":"Thank U Next 2.0","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":32500,"st":1}],"a":["Frutal","Dulce","Floral"],"d":"Abre con una explosión jugosa de manzana, fresa silvestre y granada que se siente alegre y luminosa. Luego aparece un corazón floral cremoso que termina en un fondo de malvavisco y almizcle, muy goloso y envolvente. Ideal para el día a día, para quien busca un aroma juvenil, dulce y divertido.","nt":{"s":"jugo de manzana, fresa silvestre, granada","c":"orquídea blanca, jazmín","f":"malvavisco, almizcle, sándalo"},"k":"Perfume"},
+ {"img":"img/ariana-grande-mod-vanilla-edp-100ml.png","b":"Ariana Grande","n":"Mod Vanilla","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":37500,"st":1}],"a":["Dulce","Floral"],"d":"Abre suave, con fresia rosada y ciruela jugosa sobre almizcles cremosos. Después aparecen el iris, la praliné blanca y el jazmín, y termina en vainilla con manteca de cacao. Es una opción dulce y envolvente para el día a día o una salida tranquila.","nt":{"s":"fresia rosada, ciruela, almizcles cremosos","c":"raíz de iris, praliné blanca, jazmín","f":"vainilla absoluta, manteca de cacao"},"k":"Perfume"},
+ {"img":"img/ariana-grande-mod-blush-edp-100ml.png","b":"Ariana Grande","n":"Mod Blush","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":37500,"st":1}],"a":["Frutal","Floral"],"d":"Abre brillante y frutal, con maracuyá, bergamota, frambuesa y un toque de pimienta rosa. En el corazón se vuelve floral con magnolia, rosa y pera, y deja un fondo suave de almizcle y maderas claras. Es una fragancia fresca y femenina para el día a día.","nt":{"s":"maracuyá, bergamota, frambuesa, pimienta rosa","c":"magnolia, rosa, pera","f":"ambroxan, madera suave, almizcle"},"k":"Perfume"},
+ {"img":"img/ariana-grande-cloud-edp-100ml.png","b":"Ariana Grande","n":"Cloud","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":34500,"st":1}],"a":["Dulce","Frutal"],"d":"Abre con lavanda, pera y bergamota, y enseguida se vuelve cremosa con coco, praliné y orquídea de vainilla. Deja un fondo suave de almizcle y maderas. Es una fragancia golosa, ligera y reconfortante, como un postre para el día a día.","nt":{"s":"lavanda, pera, bergamota","c":"coco, praliné, orquídea de vainilla","f":"vainilla, almizcle, madera de cachemira, sándalo"},"k":"Perfume"},
+ {"img":"img/ariana-grande-ari-edp-100ml.png","b":"Ariana Grande","n":"Ari","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":26500,"st":1}],"a":["Frutal","Floral","Dulce"],"d":"Abre con pera crujiente, toronja rosada y frambuesa, y pasa a un corazón de muguete, rosas y orquídea de vainilla. Termina con un fondo suave de malvavisco, almizcle cremoso y maderas claras. Es una opción dulce y juvenil, fácil de llevar a diario.","nt":{"s":"pera, toronja rosada, frambuesa","c":"muguete, capullos de rosa, orquídea de vainilla","f":"malvavisco, almizcle cremoso, maderas claras"},"k":"Perfume"},
+ {"img":"img/ariana-grande-moonlight-edp-100ml.png","b":"Ariana Grande","n":"Moonlight","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":28500,"st":1}],"a":["Dulce","Frutal"],"d":"Abre con grosella negra y ciruela, y luego se suaviza con malvavisco y peonía. Cierra cálido, con vainilla, ámbar y sándalo. Es una fragancia dulce y acogedora para las tardes y noches casuales.","nt":{"s":"grosella negra, ciruela","c":"malvavisco, peonía","f":"vainilla, ámbar, sándalo"},"k":"Perfume"},
+ {"img":"img/ariana-grande-god-is-a-woman-edp-100ml.png","b":"Ariana Grande","n":"God Is a Woman","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":38500,"st":1}],"a":["Dulce","Floral","Frutal"],"d":"Comienza con una pera jugosa y un toque suave de ambrette que se siente fresco y tierno. En el corazón, la rosa turca y el iris le dan un aire elegante y cremoso, y todo se apoya sobre vainilla cálida con maderas suaves. Es un perfume sensual y envolvente, perfecto para citas y noches especiales.","nt":{"s":"pera, ambrette","c":"rosa turca, iris","f":"vainilla de Madagascar, sándalo, almizcle"},"k":"Perfume"},
+ {"img":"img/ariana-grande-cloud-pink-edp-100ml.png","b":"Ariana Grande","n":"Cloud Pink","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":33500,"st":1}],"a":["Frutal","Dulce"],"d":"Abre con piña rosada, fruta del dragón y frutos rojos, y sigue con orquídea de vainilla, agua de coco y ambrette. Cierra con un fondo cálido de ámbar, almizcle y praliné. Es una variante frutal, dulce y juguetona de Cloud, ideal para el día a día.","nt":{"s":"piña rosada, fruta del dragón, frutos rojos","c":"orquídea de vainilla, agua de coco, ambrette rosado","f":"musgo, maderas ámbar, almizcle praliné"},"k":"Perfume"},
+ {"img":"img/ariana-grande-body-mist-sweet-like-candy.png","b":"Ariana Grande","n":"Body Mist Sweet Like Candy","t":["Femenino","Diseñador","Body mist"],"c":"","sz":[{"ml":0,"p":8000,"st":1,"u":"Body mist"}],"a":["Dulce","Frutal"],"d":"Body mist de la línea Sweet Like Candy: una bruma ligera para el cuerpo con el aroma dulce y goloso de la fragancia. Fácil de reaplicar durante el día.","k":"Body"},
+ {"img":"img/ariana-grande-body-mist-moonlight.png","b":"Ariana Grande","n":"Body Mist Moonlight","t":["Femenino","Diseñador","Body mist"],"c":"","sz":[{"ml":0,"p":8000,"st":1,"u":"Body mist"}],"a":["Dulce","Floral"],"d":"Body mist de la línea Moonlight: una bruma ligera para el cuerpo con su aroma dulce y acogedor. Fácil de reaplicar durante el día.","k":"Body"},
+ {"img":"img/ariana-grande-set-moonlight.png","b":"Ariana Grande","n":"Set Moonlight","t":["Femenino","Diseñador","Set"],"c":"","sz":[{"ml":0,"p":39500,"st":1,"u":"Set de 3 piezas"}],"a":["Dulce","Floral"],"d":"Set de la línea Moonlight de Ariana Grande, con presentación de regalo. Su aroma es dulce y acogedor, con grosella negra y ciruela al inicio y un fondo cálido de vainilla y ámbar. El contenido exacto de las piezas puede variar según la presentación; consúltalo por WhatsApp.","nt":{"s":"grosella negra, ciruela","c":"malvavisco, peonía","f":"vainilla, ámbar, sándalo"},"k":"Set"},
+ {"img":"img/ariana-grande-set-sweet-like-candy.png","b":"Ariana Grande","n":"Set Sweet Like Candy","t":["Femenino","Diseñador","Set"],"c":"","sz":[{"ml":0,"p":39500,"st":1,"u":"Set de 3 piezas"}],"a":["Dulce","Frutal"],"d":"Set de la línea Sweet Like Candy de Ariana Grande, con presentación de regalo. Su aroma es dulce y goloso, con mora y pera al inicio y un fondo cremoso de vainilla. El contenido exacto de las piezas puede variar según la presentación; consúltalo por WhatsApp.","nt":{"s":"mora, bergamota, pera","c":"crema batida, malvavisco, grosella negra, jazmín, madreselva, frangipani","f":"vainilla, madera de cachemira"},"k":"Set"},
+ {"b":"Jean Paul Gaultier","n":"Ultra Male Intense","img":"img/Jean%20Paul%20Gaultier%20-%20Ultra%20Male%20-%20Anuncio.png","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":125,"p":59500,"st":1}],"a":["Dulce","Especiado","Ámbar"],"d":"Una versión más intensa de Ultra Male: dulce, especiada y muy marcada, con pera y lavanda al inicio y un fondo de vainilla negra y ámbar. Para un hombre que quiere dejar huella.","nt":{"s":"pera, lavanda, menta, bergamota, limón","c":"canela, esclarea, comino","f":"vainilla negra, ámbar, pachulí, cedro"},"k":"Perfume"},
+ {"img":"img/jean-paul-gaultier-scandal-le-parfum-homme-parfum-100ml.png","b":"Jean Paul Gaultier","n":"Scandal Le Parfum","t":["Masculino","Diseñador"],"c":"Parfum","sz":[{"ml":100,"p":60500,"st":1}],"a":["Ámbar","Dulce"],"d":"Un aroma ambarado, cálido y envolvente de la línea Scandal para hombre, con haba tonka y maderas suaves en el fondo.","nt":{"s":"geranio","c":"haba tonka","f":"sándalo, vetiver"},"k":"Perfume"},
+ {"b":"Jean Paul Gaultier","n":"Le Beau Le Parfum","img":"img/Jean%20Paul%20Gaultier%20-%20Le%20Beau%20Le%20Parfum%20-%20Anuncio.png","t":["Masculino","Diseñador"],"c":"Parfum","sz":[{"ml":125,"p":56500,"st":1}],"a":["Dulce","Frutal","Ámbar"],"d":"Tropical y cremoso, con piña y coco que se vuelven más cálidos con ámbar, sándalo y haba tonka. Un perfume masculino goloso y llamativo.","nt":{"s":"piña, iris, jengibre, ciprés","c":"coco, acordes amaderados, haba tonka","f":"ámbar, sándalo lactónico, vainilla"},"k":"Perfume"},
+ {"img":"img/jean-paul-gaultier-scandal-le-parfum-femme-parfum-80ml.png","b":"Jean Paul Gaultier","n":"Scandal Le Parfum","t":["Femenino","Diseñador"],"c":"Parfum","sz":[{"ml":80,"p":58500,"st":1}],"a":["Dulce","Floral"],"d":"Una versión femenina intensa y golosa, con jazmín al inicio, caramelo salado en el corazón y un fondo cremoso de vainilla.","nt":{"s":"jazmín","c":"caramelo salado","f":"vainilla"},"k":"Perfume"},
+ {"img":"img/jean-paul-gaultier-scandal-edt-100ml.png","b":"Jean Paul Gaultier","n":"Scandal","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":56500,"st":1}],"a":["Dulce","Especiado"],"d":"Un aroma masculino dulce y llamativo, con mandarina al inicio, caramelo y haba tonka en el corazón y vetiver en el fondo.","nt":{"s":"mandarina, esclarea","c":"caramelo, haba tonka","f":"vetiver"},"k":"Perfume"},
+ {"b":"Jean Paul Gaultier","n":"Le Male Le Parfum","img":"img/Jean%20Paul%20Gaultier%20-%20Le%20Male%20Le%20Parfum%20-%20Anuncio.png","t":["Masculino","Diseñador"],"c":"EDP","sz":[{"ml":125,"p":58500,"st":1}],"a":["Dulce","Especiado","Ámbar"],"d":"Lavanda y menta que dan paso a un corazón de vainilla y benjuí, con un fondo cálido de miel, haba tonka y tabaco.","nt":{"s":"lavanda, menta","c":"vainilla, benjuí","f":"miel, haba tonka, tabaco"},"k":"Perfume"},
+ {"b":"Jean Paul Gaultier","n":"Le Male Elixir","img":"img/Jean%20Paul%20Gaultier%20-%20Le%20Male%20Elixir%20-%20Anuncio.png","t":["Masculino","Diseñador"],"c":"Parfum","sz":[{"ml":125,"p":58500,"st":1}],"a":["Dulce","Especiado","Ámbar"],"d":"Intenso, dulce y envolvente: lavanda y bergamota al inicio, vainilla y benjuí en el corazón, y un fondo de miel, haba tonka y tabaco.","nt":{"s":"lavanda, menta, bergamota","c":"vainilla, benjuí","f":"miel, haba tonka, tabaco"},"k":"Perfume"},
+ {"b":"Jean Paul Gaultier","n":"Le Beau","img":"img/Jean%20Paul%20Gaultier%20-%20Le%20Beau%20-%20Anuncio.png","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":125,"p":52500,"st":1}],"a":["Frutal","Dulce","Fresco"],"d":"La versión EDT de Le Beau, más ligera: bergamota fresca, coco cremoso y haba tonka en el fondo. Ideal para el día y el clima cálido.","nt":{"s":"bergamota","c":"coco","f":"haba tonka"},"k":"Perfume"},
+ {"img":"img/givenchy-irresistible-edp-80ml.png","b":"Givenchy","n":"Irresistible","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":80,"p":52500,"st":1}],"a":["Floral","Frutal","Amaderado"],"d":"Abre fresco y luminoso con pera chispeante y un toque suave de ambrette. Después aparece una rosa limpia y delicada con iris, y el fondo de maderas claras y almizcle deja una estela elegante y ligera. Funciona muy bien para la oficina o el uso diario, con un aire fresco y femenino.","nt":{"s":"pera, ambrette","c":"rosa, iris","f":"madera de cedro, maderas claras, almizcle"},"k":"Perfume"},
+ {"img":"img/givenchy-gentleman-edp-100ml.png","b":"Givenchy","n":"Gentleman","t":["Masculino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":55000,"st":1}],"a":["Especiado","Amaderado","Dulce"],"d":"Abre con pera y pimienta negra, y el corazón se vuelve elegante con iris y lavanda. Termina cálido, con vainilla y pachulí. Es una opción refinada y versátil para hombre, para la oficina o una noche formal.","nt":{"s":"pera, pimienta negra","c":"iris, lavanda","f":"vainilla, pachulí, haba tonka"},"k":"Perfume"},
+ {"img":"img/givenchy-gentleman-edt-100ml.png","b":"Givenchy","n":"Gentleman","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":41500,"st":1}],"a":["Especiado","Amaderado","Ámbar"],"d":"Un clásico masculino de 1974 con calidez de otra época: abre con bergamota y limón, suma miel y canela, y se asienta en un fondo profundo de cuero, musgo de roble y ámbar. Es vintage, masculino y con carácter, ideal para quien busca algo distinto y elegante en clima fresco.","nt":{"s":"miel, rosa, canela, estragón, bergamota, limón","c":"pachulí, cedro, iris, jazmín","f":"cuero, musgo de roble, vetiver, almizcle, ámbar, vainilla"},"k":"Perfume"},
+ {"img":"img/givenchy-ange-ou-demon-edp-100ml.png","b":"Givenchy","n":"Ange ou Démon","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":56500,"st":1}],"a":["Floral","Dulce","Especiado"],"d":"Abre con un contraste curioso de azafrán, tomillo y mandarina, luminoso y ligeramente especiado. El corazón de lirio, ylang-ylang y orquídea es sedoso y misterioso, y cierra con vainilla, haba tonka y maderas oscuras. Es sensual y elegante, ideal para la noche y las ocasiones especiales.","nt":{"s":"azafrán, tomillo, mandarina","c":"lirio, ylang-ylang, orquídea","f":"vainilla, haba tonka, palo de rosa, musgo de roble"},"k":"Perfume"},
+ {"img":"img/givenchy-set-irresistible-edp.png","b":"Givenchy","n":"Set Irresistible EDP","t":["Femenino","Diseñador","Set"],"c":"","sz":[{"ml":0,"p":58500,"st":1,"u":"Set de 2 piezas"}],"a":["Floral","Fresco"],"d":"Set de la línea Irresistible de Givenchy, con presentación de regalo. Su aroma es floral y luminoso, con pera y rosa sobre maderas claras. El contenido exacto de las piezas puede variar según la presentación; consúltalo por WhatsApp.","nt":{"s":"pera, ambrette","c":"rosa, iris","f":"madera de cedro, maderas claras, almizcle"},"k":"Set"},
+ {"img":"img/hugo-boss-bottled-unlimited-edt-100ml.png","b":"Hugo Boss","n":"Bottled Unlimited","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":35500,"st":1}],"a":["Fresco","Especiado","Frutal"],"d":"Abre muy fresco con menta, toronja y hoja de violeta, con una sensación casi helada. Después aparecen piña, canela y rosa que le dan un giro energético y algo dulce, y termina con almizcle blanco y sándalo. Es un perfume deportivo y juvenil, perfecto para el día y el clima cálido.","nt":{"s":"menta, toronja, hoja de violeta","c":"piña, canela, rosa","f":"almizcle blanco, ládano, sándalo"},"k":"Perfume"},
+ {"img":"img/hugo-boss-man-orange-edt-100ml.png","b":"Hugo Boss","n":"Man (Orange)","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":27000,"st":1}],"a":["Fresco","Amaderado"],"d":"Un clásico masculino de Boss, de carácter sobrio y fresco, pensado para el día a día y para quien prefiere un aroma discreto.","k":"Perfume"},
+ {"img":"img/hugo-boss-hugo-man-edt-200ml.png","b":"Hugo Boss","n":"Hugo Man","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":200,"p":34000,"st":1}],"a":["Fresco","Amaderado"],"d":"Abre verde y fresco, con manzana verde, menta y lavanda, y luego se asienta en un fondo seco de cedro, musgo de roble y pachulí. Es un clásico masculino de los años 90, ideal para el día a día, aquí en presentación grande de 200 ml.","nt":{"s":"manzana verde, menta, lavanda","c":"salvia, geranio, jazmín","f":"cedro, abeto, musgo de roble, pachulí"},"k":"Perfume"},
+ {"img":"img/hugo-boss-deep-red-edp-90ml.png","b":"Hugo Boss","n":"Deep Red","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":90,"p":27500,"st":1}],"a":["Frutal","Floral"],"d":"Abre con clementina, naranja sanguina y grosella negra, y sigue con un corazón floral de fresia y flor de jengibre. Termina con un fondo cálido de sándalo, cedro y vainilla. Es una fragancia femenina, frutal y sensual, para el día o la noche.","nt":{"s":"clementina, naranja sanguina, grosella negra","c":"fresia, flor de jengibre","f":"sándalo, cedro, vainilla"},"k":"Perfume"},
+ {"img":"img/hugo-boss-bottled-no-6-edt-100ml.png","b":"Hugo Boss","n":"Bottled Nº 6","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":38000,"st":1}],"a":["Amaderado","Especiado","Frutal"],"d":"Abre con manzana, ciruela y limón, y se vuelve especiado con canela y clavel. Termina en un fondo cálido de sándalo, vainilla y vetiver. Es un clásico masculino y elegante, para la oficina o una cena.","nt":{"s":"manzana, ciruela, limón, bergamota, geranio","c":"canela, caoba, clavel","f":"sándalo, vainilla, vetiver, cedro, olivo"},"k":"Perfume"},
+ {"img":"img/hugo-boss-the-scent-edt-100ml.png","b":"Hugo Boss","n":"The Scent","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":44500,"st":1}],"a":["Especiado","Amaderado"],"d":"Abre con jengibre, y el corazón añade la fruta maninka, dulce y suave. Termina con un fondo de cuero. Es una fragancia seductora y cálida para hombre, ideal para una cita o la noche.","nt":{"s":"jengibre","c":"maninka","f":"cuero"},"k":"Perfume"},
+ {"img":"img/hugo-boss-femme-edp-75ml.png","b":"Hugo Boss","n":"Femme","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":75,"p":21500,"st":1}],"a":["Frutal","Floral"],"d":"Abre con mandarina, grosella negra y fresia, y sigue con lirio oriental, estefanotis y rosa. Cierra con un fondo suave de almizcle, albaricoque y madera satín. Es un aroma femenino, romántico y alegre para el día a día.","nt":{"s":"mandarina, grosella negra, fresia","c":"lirio oriental, estefanotis, pétalos de rosa","f":"almizcle, albaricoque, madera satín"},"k":"Perfume"},
+ {"img":"img/hugo-boss-set-bottled.png","b":"Hugo Boss","n":"Set Bottled","t":["Masculino","Diseñador","Set"],"c":"","sz":[{"ml":0,"p":42000,"st":1,"u":"Set de 2 piezas"}],"a":["Fresco","Amaderado"],"d":"Set de la línea Bottled de Hugo Boss, con presentación de regalo. Su aroma es clásico y elegante, con manzana y canela sobre sándalo y vetiver. El contenido exacto de las piezas puede variar según la presentación; consúltalo por WhatsApp.","nt":{"s":"manzana, ciruela, limón, bergamota, geranio","c":"canela, caoba, clavel","f":"sándalo, vainilla, vetiver, cedro, olivo"},"k":"Set"},
+ {"img":"img/paco-rabanne-phantom-parfum-100ml.png","b":"Paco Rabanne","n":"Phantom","t":["Masculino","Diseñador"],"c":"Parfum","sz":[{"ml":100,"p":54500,"st":1}],"a":["Amaderado","Dulce","Fresco"],"d":"Abre fresco y aromático con bergamota, limón y cardamomo, y luego se vuelve más cálido con lavanda, geranio y cedro. Cierra con vainilla y vetiver en un fondo suave y algo dulce. Es la versión Parfum del robot de Paco Rabanne, moderna y llamativa, para el día y la noche.","nt":{"s":"bergamota, limón, ruibarbo, cardamomo","c":"lavanda, geranio, pachulí, cedro","f":"vainilla, bálsamo de tolú, vetiver"},"k":"Perfume"},
+ {"img":"img/paco-rabanne-one-million-black-edp-100ml.png","b":"Paco Rabanne","n":"One Million Black","t":["Masculino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":58500,"st":1}],"a":["Dulce","Frutal","Ámbar"],"d":"Abre jugosa con piña asada, naranja sanguina y cardamomo, y se vuelve cremosa con vainilla, coco y salvia. Cierra con un fondo oscuro de madera de ébano, pachulí y haba tonka. Es una opción dulce y seductora, pensada para la noche.","nt":{"s":"piña asada, naranja sanguina, cardamomo","c":"vainilla, coco, salvia esclarea","f":"madera de ébano, pachulí, haba tonka"},"k":"Perfume"},
+ {"b":"Paco Rabanne","n":"One Million Lucky","img":"img/paco-rabanne-one-million-lucky-edt-100ml.png","t":["Masculino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":68500,"st":1}],"a":["Frutal","Amaderado","Dulce"],"d":"Abre con ciruela y toques cítricos jugosos, y pasa a un corazón de avellana con un matiz de miel. Cierra con un fondo amaderado de cedro y musgo. Resulta una opción frutal-amaderada, divertida y cómoda para el día a día.","nt":{"s":"ciruela, pomelo, bergamota","c":"avellana, miel","f":"cedro, musgo de roble, pachulí, ámbar"},"k":"Perfume"},
+ {"img":"img/paco-rabanne-invictus-aqua-edt-100ml.png","b":"Paco Rabanne","n":"Invictus Aqua","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":57500,"st":1}],"a":["Fresco","Cítrico","Amaderado"],"d":"Abre fresco y salino, con pomelo, mandarina y un acorde marino, y luego aparece un fondo amaderado y limpio. Es un aroma deportivo y fácil de usar en clima cálido o para el trabajo.","nt":{"s":"pomelo, mandarina, notas marinas","f":"madera ámbar, musgo de roble"},"k":"Perfume"},
+ {"img":"img/paco-rabanne-invictus-elixir-parfum-100ml.png","b":"Paco Rabanne","n":"Invictus Elixir","t":["Masculino","Diseñador"],"c":"Parfum","sz":[{"ml":100,"p":58000,"st":1}],"a":["Fresco","Ámbar","Dulce"],"d":"Una versión más profunda y cálida de Invictus, con un arranque mineral y salado que se asienta en un fondo cremoso de vainilla. Transmite un carácter seguro y nocturno, para noches frescas y ocasiones especiales.","k":"Perfume"},
+ {"img":"img/paco-rabanne-fame-parfum-parfum-80ml.png","b":"Paco Rabanne","n":"Fame Parfum","t":["Femenino","Diseñador"],"c":"Parfum","sz":[{"ml":80,"p":66500,"st":1}],"a":["Dulce","Floral","Ámbar"],"d":"Abre con mango, bergamota y pimienta rosa, y sigue con jazmín, incienso y pachulí. Cierra cálido y cremoso con almizcle, benjuí y sándalo. Es la versión más concentrada de Fame: dulce, floral y glamurosa, para citas y noches especiales.","nt":{"s":"mango, bergamota, pimienta rosa","c":"jazmín, incienso, pachulí","f":"almizcle, benjuí, sándalo"},"k":"Perfume"},
+ {"img":"img/paco-rabanne-invictus-parfum-parfum-100ml.png","b":"Paco Rabanne","n":"Invictus Parfum","t":["Masculino","Diseñador"],"c":"Parfum","sz":[{"ml":100,"p":58500,"st":1}],"a":["Fresco","Amaderado","Especiado"],"d":"Mantiene el aire fresco y acuático de Invictus, con lavanda y pimienta rosa, y lo lleva a un corazón de jabón negro, mirto y hoja de violeta. Cierra en un fondo suave de cashmeran, almizcle y sándalo. Es deportivo y a la vez más elegante, útil para el día y la noche.","nt":{"s":"notas acuáticas, lavanda, pimienta rosa","c":"jabón negro, mirto, hoja de violeta","f":"cashmeran, almizcle, sándalo"},"k":"Perfume"},
+ {"img":"img/paco-rabanne-phantom-intense-edp-150ml.png","b":"Paco Rabanne","n":"Phantom Intense","t":["Masculino","Diseñador"],"c":"EDP","sz":[{"ml":150,"p":66000,"st":1}],"a":["Amaderado","Ámbar","Dulce"],"d":"Abre con flor de naranjo escarchada, limón y cardamomo, y se vuelve aromático y cálido con lavanda, salvia esclarea y ron. Termina con vainilla, cedro y musgo. Es una versión más intensa y envolvente de Phantom, ideal para salir de noche y para clima fresco; aquí en formato grande de 150 ml.","nt":{"s":"flor de naranjo escarchada, limón, cardamomo","c":"lavanda, salvia esclarea, ron absoluto","f":"vainilla, cedro, musgo"},"k":"Perfume"},
+ {"img":"img/paco-rabanne-one-million-elixir-parfum-100ml.png","b":"Paco Rabanne","n":"One Million Elixir","t":["Masculino","Diseñador"],"c":"Parfum","sz":[{"ml":100,"p":58500,"st":1}],"a":["Dulce","Ámbar","Floral"],"d":"Abre con manzana y davana, y pasa a un corazón de rosa damascena y osmanthus con cedro. Cierra con vainilla, haba tonka y pachulí. Es una versión intensa y envolvente de One Million, pensada para la noche y las ocasiones especiales.","nt":{"s":"manzana, davana","c":"rosa damascena, osmanthus, cedro","f":"vainilla absoluta, haba tonka, pachulí"},"k":"Perfume"},
+ {"img":"img/paco-rabanne-invictus-victory-elixir-parfum-100ml.png","b":"Paco Rabanne","n":"Invictus Victory Elixir","t":["Masculino","Diseñador"],"c":"Parfum","sz":[{"ml":100,"p":56500,"st":1}],"a":["Especiado","Dulce","Ámbar"],"d":"Abre con lavandín, cardamomo verde y pimienta negra, y sigue con incienso y pachulí. Cierra con un fondo cálido y goloso de vainilla y haba tonka. Transmite un aire seguro y nocturno, ideal para citas y noches frescas.","nt":{"s":"lavandín, cardamomo verde, pimienta negra","c":"incienso, pachulí","f":"vainilla, haba tonka"},"k":"Perfume"},
+ {"img":"img/paco-rabanne-invictus-edt-100ml.png","b":"Paco Rabanne","n":"Invictus","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":48500,"st":1}],"a":["Fresco","Amaderado","Cítrico"],"d":"Abre fresco, con pomelo y notas marinas, y luego aparecen la hoja de laurel y el jazmín. Cierra con un fondo amaderado y de musgo. Es un aroma deportivo, fácil de llevar y muy versátil para el día.","nt":{"s":"pomelo, notas marinas, mandarina","c":"hoja de laurel, jazmín","f":"madera de guayaco, musgo de roble, pachulí, ámbar gris"},"k":"Perfume"},
+ {"img":"img/paco-rabanne-lady-million-edp-80ml.png","b":"Paco Rabanne","n":"Lady Million","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":80,"p":54500,"st":1}],"a":["Floral","Frutal","Dulce"],"d":"Abre brillante, con frambuesa y neroli, y pasa a un corazón de flores blancas. Termina cálido, con miel y almizcle. Es un aroma femenino y glamuroso para ocasiones especiales.","nt":{"s":"frambuesa, neroli, limón","c":"gardenia, jazmín, flor de naranjo","f":"miel, pachulí, ámbar, almizcle blanco"},"k":"Perfume"},
+ {"img":"img/paco-rabanne-fame-edp-80ml.png","b":"Paco Rabanne","n":"Fame","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":80,"p":63500,"st":1}],"a":["Dulce","Frutal","Floral"],"d":"Abre con mango jugoso y se asienta en un jazmín cremoso. Deja un fondo dulce y suave. Es un aroma juvenil y divertido, útil para el día a día y para salir.","nt":{"s":"mango","c":"jazmín","f":"vainilla, sándalo"},"k":"Perfume"},
+ {"img":"img/paco-rabanne-fame-intense-edp-80ml.png","b":"Paco Rabanne","n":"Fame Intense","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":80,"p":67000,"st":1}],"a":["Floral","Dulce","Ámbar"],"d":"Abre con agua de coco, bergamota y pimienta rosa, y sigue con incienso, ylang ylang y jazmín. Cierra con sándalo, almizcle y cedro. Es una versión más profunda y envolvente de Fame, glamurosa y cálida, para noches y ocasiones especiales.","nt":{"s":"agua de coco, bergamota, pimienta rosa","c":"incienso, ylang ylang, jazmín","f":"sándalo, almizcle mineral, cedro"},"k":"Perfume"},
+ {"img":"img/paco-rabanne-one-million-edt-100ml.png","b":"Paco Rabanne","n":"One Million","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":46500,"st":1}],"a":["Especiado","Dulce","Ámbar"],"d":"Abre con mandarina sanguina, pomelo y menta, y luego revela canela y rosa. Cierra con cuero, madera y ámbar. Es un clásico llamativo y cálido para salir de noche.","nt":{"s":"mandarina sanguina, pomelo, menta","c":"canela, notas especiadas, rosa","f":"cuero, notas amaderadas, ámbar, pachulí"},"k":"Perfume"},
+ {"img":"img/paco-rabanne-pure-xs-edt-100ml.png","b":"Paco Rabanne","n":"Pure XS","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":53000,"st":1}],"a":["Especiado","Dulce","Amaderado"],"d":"Abre con jengibre, tomillo y cítricos, y luego se vuelve cálido y dulce con vainilla, canela y cuero. Cierra con cedro, mirra y pachulí. Es un aroma seductor para citas y noches.","nt":{"s":"jengibre, acorde verde, tomillo, bergamota, pomelo","c":"vainilla, canela, cuero, licor, manzana","f":"cedro, mirra, azúcar, cashmeran, pachulí"},"k":"Perfume"},
+ {"img":"img/carolina-herrera-good-girl-jasmine-absolute-edp-80ml.png","b":"Carolina Herrera","n":"Good Girl Jasmine Absolute","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":80,"p":68500,"st":1}],"a":["Floral","Dulce","Ámbar"],"d":"Abre con un toque brillante de mandarina y grosella negra, y enseguida da paso a un jazmín cremoso con un matiz de almendra amarga. Se asienta en un fondo goloso de toffee y haba tonka tostada, cálido y envolvente. Es un floral dulce y con presencia para noches u ocasiones especiales.","nt":{"s":"mandarina, grosella negra","c":"jazmín, almendra amarga","f":"acorde de toffee, haba tonka tostada"},"k":"Perfume"},
+ {"img":"img/carolina-herrera-good-girl-blush-crystal-class-edp-80ml.png","b":"Carolina Herrera","n":"Good Girl Blush Crystal Glass","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":80,"p":71500,"st":1}],"a":["Floral","Dulce","Frutal"],"d":"Edición de colección del Good Girl Blush: arranca fresca con bergamota y un toque de almendra amarga, y se abre en un corazón floral suave de ylang-ylang y peonía. Cierra con vainilla y haba tonka, para un fondo cremoso y reconfortante. Un floral dulce y delicado para el día a día o para regalar.","nt":{"s":"bergamota, almendra amarga, mandarina","c":"peonía, ylang ylang, rosa","f":"vainilla, haba tonka"},"k":"Perfume"},
+ {"img":"img/carolina-herrera-good-girl-crystal-class-edp-80ml.png","b":"Carolina Herrera","n":"Good Girl Crystal Glass","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":80,"p":66500,"st":1}],"a":["Floral","Dulce","Ámbar"],"d":"Edición de colección del icónico Good Girl: comienza con almendra y café con un destello cítrico, se vuelve floral con jazmín sambac y tuberosa, y cierra con un fondo cálido de haba tonka y cacao. Elegante y con carácter, para noches y eventos.","nt":{"s":"almendra, café, bergamota, limón","c":"jazmín sambac, tuberosa","f":"haba tonka, cacao"},"k":"Perfume"},
+ {"img":"img/carolina-herrera-la-bomba-intense-edp-80ml.png","b":"Carolina Herrera","n":"La Bomba Intense","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":80,"p":68500,"st":1}],"a":["Floral","Frutal","Ámbar"],"d":"Abre con moras silvestres jugosas y un toque de bergamota, y luego muestra un corazón floral de orquídea venezolana y flor de naranjo. Termina cálido y envolvente con ámbar rojo y pachulí. Es una versión más intensa y llamativa de La Bomba, para ocasiones nocturnas.","nt":{"s":"moras silvestres, bergamota","c":"orquídea venezolana, flor de naranjo","f":"ámbar rojo, pachulí"},"k":"Perfume"},
+ {"img":"img/carolina-herrera-212-nyc-femme-edt-100ml.png","b":"Carolina Herrera","n":"212 NYC","t":["Femenino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":52500,"st":1}],"a":["Floral","Fresco","Cítrico"],"d":"Abre luminosa con bergamota y naranja, y pasa a un corazón floral de gardenia y camelia. Deja un fondo suave de sándalo y almizcle, limpio y discreto. Es un perfume femenino fresco y fácil de llevar, adecuado para la oficina y el uso diario.","nt":{"s":"bergamota, naranja, mandarina","c":"gardenia, camelia, lirio","f":"sándalo, almizcle blanco"},"k":"Perfume"},
+ {"img":"img/carolina-herrera-la-bomba-edp-80ml.png","b":"Carolina Herrera","n":"La Bomba","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":80,"p":65500,"st":1}],"a":["Frutal","Floral","Dulce"],"d":"Abre con una explosión de pitaya, y se redondea con peonía cereza y frangipani rojo. El fondo es de vainilla solar, cálido y luminoso. Es un perfume femenino alegre y divertido, para quien disfruta de lo frutal y floral con un toque dulce.","nt":{"s":"pitaya","c":"peonía cereza, frangipani rojo","f":"vainilla solar"},"k":"Perfume"},
+ {"img":"img/carolina-herrera-212-vip-edt-100ml.png","b":"Carolina Herrera","n":"212 VIP","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":49500,"st":1}],"a":["Fresco","Especiado","Amaderado"],"d":"Abre con lima y menta helada, con un aire de fiesta, y luego aparecen el jengibre y un acorde de vodka frío. Se asienta en madera kingwood y haba tonka, con un fondo algo dulce. Es un perfume masculino enérgico y nocturno, pensado para salir y socializar.","nt":{"s":"lima, menta helada","c":"jengibre, vodka helado","f":"kingwood, haba tonka"},"k":"Perfume"},
+ {"img":"img/carolina-herrera-bad-boy-edt-100ml.png","b":"Carolina Herrera","n":"Bad Boy","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":55500,"st":1}],"a":["Especiado","Amaderado","Dulce"],"d":"Abre con bergamota verde y pimienta blanca y negra, de carácter chispeante. Después aparece la salvia y se asienta en un fondo cálido de haba tonka, cacao y madera ámbar. Es un perfume masculino atrevido y moderno, ideal para la noche.","nt":{"s":"bergamota verde, pimienta blanca, pimienta negra","c":"salvia","f":"haba tonka, cacao, madera ámbar"},"k":"Perfume"},
+ {"img":"img/carolina-herrera-very-good-girl-edp-80ml.png","b":"Carolina Herrera","n":"Very Good Girl","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":80,"p":63500,"st":1}],"a":["Frutal","Floral","Dulce"],"d":"Abre con grosella roja y lichi, jugosos y vivaces, y luego se vuelve floral con rosa. Termina con vainilla y vetiver en un fondo cálido y suave. Es un perfume femenino coqueto y alegre, para el día a día o salidas casuales.","nt":{"s":"grosella roja, lichi","c":"rosa, lirio","f":"vainilla, vetiver"},"k":"Perfume"},
+ {"img":"img/carolina-herrera-bad-boy-extreme-edp-100ml.png","b":"Carolina Herrera","n":"Bad Boy Extreme","t":["Masculino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":66000,"st":1}],"a":["Especiado","Amaderado","Dulce"],"d":"Abre con jengibre picante y bergamota, y evoluciona hacia un corazón de vetiver y cacao. Cierra con pachulí y haba tonka, para un fondo profundo y algo dulce. Es una versión más intensa y oscura para hombre, pensada para noches y climas frescos.","nt":{"s":"jengibre, bergamota","c":"vetiver, cacao","f":"pachulí, haba tonka"},"k":"Perfume"},
+ {"b":"Carolina Herrera","n":"212 VIP Black","img":"img/carolina-herrera-212-vip-black-edp-100ml.png","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":52500,"st":1}],"a":["Especiado","Dulce","Fresco"],"d":"Abre con ajenjo de aire anisado y se vuelve aromático con lavanda y un toque de cuero. El fondo es de vainilla y almizcle, con un perfil ahumado y dulce a la vez. Es un perfume masculino intenso y nocturno, pensado para fiestas y salidas.","nt":{"s":"ajenjo","c":"lavanda, cuero","f":"vainilla, almizcle"},"k":"Perfume"},
+ {"img":"img/carolina-herrera-212-vip-rose-edp-80ml.png","b":"Carolina Herrera","n":"212 VIP Rose","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":80,"p":58500,"st":1}],"a":["Floral","Frutal","Fresco"],"d":"Abre con champán rosé y pimienta rosa, chispeantes y festivos, y luego se vuelve floral con flor de durazno y un ramo de rosas. Termina con madera suave y almizcle. Es un perfume femenino ligero y burbujeante, para fiestas, citas o salidas de día.","nt":{"s":"champán rosé, pimienta rosa","c":"flor de durazno, ramo de rosas","f":"madera queenwood, almizcle"},"k":"Perfume"},
+ {"img":"img/carolina-herrera-212-heroes-edt-90ml.png","b":"Carolina Herrera","n":"212 Heroes","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":90,"p":54000,"st":1}],"a":["Fresco","Frutal","Amaderado"],"d":"Abre con pera y jengibre, con un aire fresco y juvenil, y pasa a un corazón verde de geranio y salvia. Deja un fondo suave de almizcle y notas amaderadas. Es un perfume masculino casual y desenfadado, ideal para el día a día.","nt":{"s":"pera, jengibre","c":"geranio, salvia","f":"almizcle, notas amaderadas"},"k":"Perfume"},
+ {"img":"img/carolina-herrera-212-sexy-homme-edt-100ml.png","b":"Carolina Herrera","n":"212 Sexy","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":46800,"st":1}],"a":["Especiado","Ámbar","Dulce"],"d":"Abre con bergamota, mandarina y notas verdes, y luego se vuelve especiado con cardamomo y pimienta. El fondo es cálido, de ámbar, vainilla y sándalo. Es un perfume masculino sensual, pensado para citas y noches.","nt":{"s":"bergamota, mandarina, notas verdes","c":"cardamomo, pimienta, caléndula","f":"ámbar, vainilla, sándalo, almizcle"},"k":"Perfume"},
+ {"img":"img/carolina-herrera-good-girl-blush-elixir-edp-80ml.png","b":"Carolina Herrera","n":"Good Girl Blush Elixir","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":80,"p":68500,"st":1}],"a":["Floral","Dulce","Ámbar"],"d":"Abre con bergamota y mandarina, con un toque de almendra amarga, y se vuelve floral con rosa y ylang-ylang. El fondo es de vainilla y pachulí, más profundo y envolvente. Es una versión concentrada y cálida para mujer, ideal para ocasiones especiales.","nt":{"s":"bergamota, mandarina, almendra amarga","c":"rosa, ylang-ylang","f":"vainilla, pachulí"},"k":"Perfume"},
+ {"img":"img/carolina-herrera-212-nyc-homme-edt-100ml.png","b":"Carolina Herrera","n":"212 NYC","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":48500,"st":1}],"a":["Fresco","Especiado","Amaderado"],"d":"Abre con hojas cítricas y notas verdes, y se vuelve especiado con jengibre y gardenia. Termina con sándalo, madera de guayaco e incienso. Es un perfume masculino fresco y urbano, para la oficina y el uso diario.","nt":{"s":"hojas cítricas, hierba cortada, especias","c":"jengibre, gardenia","f":"sándalo, madera de guayaco, incienso"},"k":"Perfume"},
+ {"img":"img/carolina-herrera-good-girl-blush-edp-80ml.png","b":"Carolina Herrera","n":"Good Girl Blush","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":80,"p":64500,"st":1}],"a":["Floral","Dulce","Frutal"],"d":"Abre con bergamota y almendra amarga, y se vuelve floral con ylang-ylang y peonía. Termina con vainilla y haba tonka, suaves y cremosas. Es un perfume femenino romántico y cálido, para el día a día o citas.","nt":{"s":"bergamota, mandarina, almendra amarga","c":"ylang-ylang, peonía, rosa","f":"vainilla, haba tonka"},"k":"Perfume"},
+ {"img":"img/carolina-herrera-ch-edt-100ml.png","b":"Carolina Herrera","n":"CH","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":48500,"st":1}],"a":["Amaderado","Especiado","Fresco"],"d":"Abre con pomelo y hojas de violeta, de aire fresco y verde, y luego aparecen el azafrán y el ciclamen. Se asienta en cashmeran y cuero, con carácter amaderado. Es un perfume masculino elegante y seguro, para la oficina o salidas formales.","nt":{"s":"pomelo, hojas de violeta","c":"azafrán, ciclamen","f":"cashmeran, cuero"},"k":"Perfume"},
+ {"img":"img/carolina-herrera-212-sexy-femme-edp-100ml.png","b":"Carolina Herrera","n":"212 Sexy","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":50500,"st":1}],"a":["Dulce","Floral","Ámbar"],"d":"Abre con cítricos, bergamota y pimienta rosa, y se vuelve floral con gardenia. Se asienta en un fondo cálido y dulce de vainilla, sándalo y almizcle blanco. Es un perfume femenino seductor y suave, ideal para la noche y las citas.","nt":{"s":"cítricos, bergamota, pimienta rosa","c":"gardenia, pétalos de flores","f":"almizcle blanco, sándalo, vainilla"},"k":"Perfume"},
+ {"img":"img/carolina-herrera-good-girl-edp-80ml.png","b":"Carolina Herrera","n":"Good Girl","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":80,"p":58500,"st":1}],"a":["Floral","Dulce","Ámbar"],"d":"El icónico zapato de tacón: abre con almendra, café y un toque cítrico, se vuelve floral con jazmín sambac y tuberosa, y cierra con un fondo cálido de haba tonka y cacao. Seductor y con carácter, ideal para la noche y ocasiones especiales.","nt":{"s":"almendra, café, bergamota, limón","c":"jazmín sambac, tuberosa","f":"haba tonka, cacao"},"k":"Perfume"},
+ {"img":"img/carolina-herrera-set-bad-boy.png","b":"Carolina Herrera","n":"Set Bad Boy","t":["Masculino","Diseñador","Set"],"c":"","sz":[{"ml":0,"p":59500,"st":1,"u":"Set de 2 piezas"}],"a":["Especiado","Amaderado","Dulce"],"d":"Set de la línea Bad Boy de Carolina Herrera, con presentación de regalo. Su aroma es atrevido y moderno, con pimienta y salvia sobre haba tonka y cacao. El contenido exacto de las piezas puede variar según la presentación; consúltalo por WhatsApp.","nt":{"s":"bergamota verde, pimienta blanca, pimienta negra","c":"salvia","f":"haba tonka, cacao, madera ámbar"},"k":"Set"},
+ {"img":"img/carolina-herrera-tester-212-nyc-edt-100ml.png","b":"Carolina Herrera","n":"Tester 212 NYC","t":["Femenino","Diseñador","Tester"],"c":"EDT","sz":[{"ml":100,"p":38500,"st":1,"x":"· Tester"}],"a":["Floral","Fresco"],"d":"Presentación tester de 212 NYC para mujer: es el mismo perfume en empaque de prueba, normalmente sin caja comercial. Abre luminoso con bergamota y naranja, se vuelve floral con gardenia y camelia, y deja un fondo suave de sándalo y almizcle. Fresco y fácil de llevar para el día a día.","nt":{"s":"bergamota, naranja, mandarina","c":"gardenia, camelia, lirio","f":"sándalo, almizcle blanco"},"k":"Tester"},
+ {"img":"img/burberry-hero-edt-100ml.png","b":"Burberry","n":"Hero","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":52000,"st":1}],"a":["Amaderado","Fresco","Especiado"],"d":"Abre fresco, con bergamota y enebro, y el corazón añade pimienta negra. Termina en un fondo amaderado de cedro. Es una fragancia masculina limpia y versátil, para el día a día o la oficina.","nt":{"s":"bergamota, enebro","c":"pimienta negra","f":"madera de cedro, cedro de Virginia"},"k":"Perfume"},
+ {"img":"img/burberry-her-edt-100ml.png","b":"Burberry","n":"Her","t":["Femenino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":57500,"st":1}],"a":["Frutal","Floral","Dulce"],"d":"Abre con pera verde, fresa y grosella negra, jugosa y con un toque chispeante de pimienta rosa. El corazón floral de madreselva, peonía y rosa da paso a un fondo suave de almizcle y cedro. Es juvenil, alegre y fácil de llevar, ideal para el día y la primavera.","nt":{"s":"pera verde, fresa, grosella negra, pimienta rosa","c":"madreselva, peonía, rosa, lirio de los valles","f":"almizcle, madera de cedro"},"k":"Perfume"},
+ {"img":"img/burberry-her-edp-100ml.png","b":"Burberry","n":"Her","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":58500,"st":1}],"a":["Frutal","Dulce"],"d":"Abre con un cóctel de frutos rojos: mora, frambuesa, cereza ácida y fresa. El corazón añade jazmín y violeta, y cierra con almizcle, ámbar y vainilla. Es una fragancia golosa, vibrante y juvenil, para el día o la noche.","nt":{"s":"mora, frambuesa, cereza ácida, fresa","c":"jazmín, violeta","f":"almizcle, ámbar, vainilla, cashmeran, musgo de roble"},"k":"Perfume"},
+ {"img":"img/prada-paradigme-edp-100ml.png","b":"Prada","n":"Paradigme","t":["Masculino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":68000,"st":1}],"a":["Fresco","Amaderado","Ámbar"],"d":"Abre fresco y limpio con bergamota de Calabria y almizcles aireados. El corazón de geranio da un toque floral verde y elegante, y el fondo ambarado de benjuí, bálsamo del Perú y guayaco aporta calidez y profundidad. Es refinado y moderno, pensado para el trabajo y las ocasiones formales.","nt":{"s":"bergamota de Calabria, almizcle","c":"geranio de Bourbon, geranio rosa","f":"benjuí, bálsamo del Perú, madera de guayaco"},"k":"Perfume"},
+ {"img":"img/prada-paradoxe-intense-edp-90ml.png","b":"Prada","n":"Paradoxe Intense","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":90,"p":75000,"st":1}],"a":["Floral","Dulce","Ámbar"],"d":"Abre con bergamota, neroli y un toque de pera, luminoso y suave. El corazón floral de neroli y jazmín da paso a un fondo cálido y cremoso de vainilla, ámbar y almizcle blanco. Es envolvente y sensual, ideal para tardes y noches frescas.","nt":{"s":"bergamota, brotes de neroli, acorde de pera","c":"esencia de neroli, jazmín, acorde de musgo","f":"acorde de ámbar, vainilla, almizcle blanco"},"k":"Perfume"},
+ {"img":"img/prada-paradoxe-edp-90ml.png","b":"Prada","n":"Paradoxe","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":90,"p":68500,"st":1}],"a":["Floral","Ámbar"],"d":"Abre luminosa, con neroli, pera y bergamota, y el corazón se vuelve floral con jazmín. Termina con un fondo suave de ámbar y almizcle. Es una fragancia femenina elegante y limpia, para el día o una ocasión especial.","nt":{"s":"neroli, pera, bergamota","c":"jazmín","f":"ámbar, almizcle"},"k":"Perfume"},
+ {"img":"img/giorgio-armani-acqua-di-gio-parfum-100ml.png","b":"Giorgio Armani","n":"Acqua di Giò","t":["Masculino","Diseñador"],"c":"Parfum","sz":[{"ml":100,"p":64500,"st":1}],"a":["Fresco","Amaderado","Especiado"],"d":"Abre con notas marinas y bergamota, fresco y salino. El corazón de romero, salvia esclarea y geranio es aromático y limpio, y el fondo de incienso y pachulí lo vuelve más oscuro y sofisticado. Es la versión más intensa y elegante de Acqua di Giò, para la noche y las ocasiones formales.","nt":{"s":"notas marinas, bergamota","c":"romero, salvia esclarea, geranio","f":"incienso, pachulí"},"k":"Perfume"},
+ {"img":"img/giorgio-armani-acqua-di-gio-profondo-edp-100ml.png","b":"Giorgio Armani","n":"Acqua di Giò Profondo","t":["Masculino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":62500,"st":1}],"a":["Fresco","Amaderado","Cítrico"],"d":"Abre con notas marinas, bergamota y mandarina verde, fresco y profundo como el mar. El corazón aromático de romero, lavanda y ciprés le da un carácter limpio y masculino, y el fondo de pachulí, almizcle, cedro y ámbar gris lo deja mineral y duradero. Versátil para el día a día, la oficina o salidas.","nt":{"s":"notas marinas, bergamota, mandarina verde","c":"romero, lavanda, ciprés, almáciga","f":"notas minerales, ámbar gris, cedro, almizcle, pachulí"},"k":"Perfume"},
+ {"img":"img/giorgio-armani-acqua-di-gio-femme-edt-100ml.png","b":"Giorgio Armani","n":"Acqua di Giò","t":["Femenino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":48500,"st":1}],"a":["Frutal","Floral","Fresco"],"d":"Abre con melón y durazno, y el corazón se vuelve floral con fresia, jazmín y lirio de los valles. Cierra con un fondo suave de cedro, ámbar y almizcle. Es un aroma femenino fresco y delicado, para el día a día.","nt":{"s":"melón, durazno","c":"fresia, jazmín, lirio de los valles","f":"cedro, ámbar, almizcle"},"k":"Perfume"},
+ {"img":"img/giorgio-armani-acqua-di-gio-homme-edt-100ml.png","b":"Giorgio Armani","n":"Acqua di Giò","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":48500,"st":1}],"a":["Fresco","Cítrico","Amaderado"],"d":"Abre muy cítrico, con lima, limón, bergamota y mandarina, y el corazón añade notas marinas, jazmín y romero. Termina con un fondo de almizcle blanco, cedro y pachulí. Es un clásico fresco y marino para hombre, ideal para el día a día y el verano.","nt":{"s":"lima, limón, bergamota, neroli, mandarina verde, naranja","c":"notas marinas, jazmín, calone, durazno, romero","f":"almizcle blanco, cedro, musgo de roble, pachulí, ámbar"},"k":"Perfume"},
+ {"img":"img/lattafa-yara-moi-edp-100ml.png","b":"Lattafa","n":"Yara Moi","t":["Femenino","Árabe"],"c":"EDP","sz":[{"ml":100,"p":18500,"st":1}],"a":["Dulce","Floral","Frutal"],"d":"Abre con pera y pimienta rosa suaves, con un fondo jugoso de grosella negra. El corazón es floral y cremoso, con tuberosa, jazmín y almendra, y termina con vainilla, cashmeran y pachulí. Es una opción dulce y envolvente para mujer.","nt":{"s":"pera, pimienta rosa, grosella negra","c":"tuberosa, jazmín, almendra","f":"vainilla, cashmeran, pachulí"},"k":"Perfume"},
+ {"img":"img/lattafa-yara-tous-edp-100ml.png","b":"Lattafa","n":"Yara Tous","t":["Femenino","Árabe"],"c":"EDP","sz":[{"ml":100,"p":18500,"st":1}],"a":["Frutal","Floral","Dulce"],"d":"Abre tropical con mango, coco y maracuyá, y luego se vuelve floral y suave con jazmín, heliotropo y azahar. Termina con un fondo cremoso y empolvado de vainilla, cashmeran y almizcle. Es alegre y veraniego, pensado para el día.","nt":{"s":"mango, coco, maracuyá","c":"jazmín, heliotropo, azahar","f":"vainilla, cashmeran, almizcle"},"k":"Perfume"},
+ {"img":"img/lattafa-yara-candy-edp-100ml.png","b":"Lattafa","n":"Yara Candy","t":["Femenino","Árabe"],"c":"EDP","sz":[{"ml":100,"p":19500,"st":1}],"a":["Dulce","Frutal","Floral"],"d":"Abre con mandarina verde y grosella negra, y su corazón recuerda a un caramelo de fresa efervescente con gardenia. Cierra con un fondo dulce y suave de sándalo, vainilla, almizcle y ámbar. Es juguetón y muy goloso, ideal para quienes buscan algo dulce y divertido.","nt":{"s":"mandarina verde, grosella negra","c":"caramelo de fresa efervescente, gardenia","f":"sándalo, vainilla, almizcle, ámbar"},"k":"Perfume"},
+ {"img":"img/lattafa-set-yara-2-piezas.png","b":"Lattafa","n":"Set Yara 2 piezas","t":["Femenino","Árabe","Set"],"c":"","sz":[{"ml":0,"p":22500,"st":1,"u":"Set de 2 piezas"}],"a":["Dulce","Frutal"],"d":"Set de la línea Yara de Lattafa, con presentación de regalo. Su aroma es dulce y suave, con orquídea y frutas tropicales sobre vainilla y almizcle. El contenido exacto de las piezas puede variar según la presentación; consúltalo por WhatsApp.","nt":{"s":"orquídea, heliotropo, mandarina","c":"acorde gourmand, frutas tropicales","f":"vainilla, almizcle, sándalo"},"k":"Set"},
+ {"img":"img/lattafa-set-yara.png","b":"Lattafa","n":"Set Yara","t":["Femenino","Árabe","Set"],"c":"","sz":[{"ml":0,"p":34500,"st":1,"u":"Set de 2 piezas"}],"a":["Dulce","Frutal"],"d":"Set de la línea Yara de Lattafa, con presentación de regalo. Su aroma es dulce y suave, con orquídea y frutas tropicales sobre vainilla y almizcle. El contenido exacto de las piezas puede variar según la presentación; consúltalo por WhatsApp.","nt":{"s":"orquídea, heliotropo, mandarina","c":"acorde gourmand, frutas tropicales","f":"vainilla, almizcle, sándalo"},"k":"Set"},
+ {"img":"img/lattafa-set-my-yara-collection-25ml.png","b":"Lattafa","n":"Set My Yara Collection","t":["Femenino","Árabe","Set"],"c":"","sz":[{"ml":25,"p":26500,"st":1,"u":"4 × 25 ml"}],"a":["Dulce","Frutal","Floral"],"d":"Colección de 4 fragancias de la familia Yara de Lattafa, de 25 ml cada una. Es una forma práctica de conocer varias versiones —dulces, frutales y florales— antes de elegir tu favorita, o de regalar algo variado. El contenido exacto de las piezas puede variar según la presentación; consúltalo por WhatsApp.","k":"Set"},
+ {"img":"img/dior-miss-dior-essence-edp-100ml.png","b":"Dior","n":"Miss Dior Essence","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":97000,"st":1}],"a":["Frutal","Floral","Amaderado"],"d":"Abre con mora y flor de saúco, y se centra en un jazmín sambac cálido. Cierra con un fondo ahumado de roble. Es una versión intensa y distinta de Miss Dior, elegante y con presencia, para la tarde y la noche.","nt":{"s":"mora, flor de saúco","c":"jazmín sambac","f":"roble ahumado"},"k":"Perfume"},
+ {"img":"img/dior-miss-dior-rose-n-roses-edt-100ml.png","b":"Dior","n":"Miss Dior Rose N'Roses","t":["Femenino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":76000,"st":1}],"a":["Floral","Fresco"],"d":"Es una rosa fresca y delicada, con aire de jardín: abre con mandarina, se centra en rosas de Grasse y damascena con geranio, y cierra con almizcle blanco. Resulta ligera, romántica y fácil de usar de día y en primavera.","nt":{"s":"mandarina","c":"rosa de Grasse, rosa damascena, geranio","f":"almizcle blanco"},"k":"Perfume"},
+ {"img":"img/dior-miss-dior-edp-100ml.png","b":"Dior","n":"Miss Dior","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":90500,"st":1}],"a":["Floral","Fresco","Ámbar"],"d":"Es un ramo de rosas con peonía, fresco y envolvente. Termina con un fondo suave de pachulí y almizcle. Resulta romántico y elegante, ideal para el día a día y para ocasiones especiales.","nt":{"c":"rosa de Grasse, rosa damascena, peonía","f":"pachulí, almizcle blanco"},"k":"Perfume"},
+ {"img":"img/dior-miss-dior-blooming-bouquet-edt-100ml.png","b":"Dior","n":"Miss Dior Blooming Bouquet","t":["Femenino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":76500,"st":1}],"a":["Floral","Fresco","Frutal"],"d":"Es un ramo fresco y delicado de peonía y rosa, con un toque frutal. Cierra con almizcle blanco suave. Es ligera y romántica, ideal para el día y la primavera.","nt":{"s":"mandarina siciliana","c":"peonía, rosa damascena, flor de albaricoque","f":"almizcle blanco"},"k":"Perfume"},
+ {"img":"img/dior-sauvage-edt-100ml.png","b":"Dior","n":"Sauvage","t":["Masculino","Diseñador"],"c":"EDT","sz":[{"ml":100,"p":66500,"st":1}],"a":["Fresco","Especiado","Ámbar"],"d":"Abre con bergamota fresca y pimienta, y luego aparece la lavanda. Cierra con un fondo ambarado y limpio. Es un aroma fresco y versátil para el día a día.","nt":{"s":"bergamota de Calabria, pimienta","c":"pimienta de Sichuan, lavanda, pimienta rosa, vetiver, pachulí, geranio, elemí","f":"ambroxan, cedro, labdanum"},"k":"Perfume"},
+ {"img":"img/dior-sauvage-edp-100ml.png","b":"Dior","n":"Sauvage","t":["Masculino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":78500,"st":1}],"a":["Especiado","Ámbar","Dulce"],"d":"Es más cálido y suave que el EDT, con especias y un fondo ambarado con vainilla. Es elegante y envolvente, ideal para la noche y el clima fresco.","nt":{"s":"bergamota de Calabria, pimienta","c":"pimienta de Sichuan, lavanda, pimienta rosa, anís estrellado, nuez moscada","f":"ambroxan, vainilla, cedro, labdanum"},"k":"Perfume"},
+ {"img":"img/chanel-coco-mademoiselle-edp-100ml.png","b":"Chanel","n":"Coco Mademoiselle","t":["Femenino","Diseñador"],"c":"EDP","sz":[{"ml":100,"p":108500,"st":1}],"a":["Cítrico","Floral","Ámbar"],"d":"Abre luminoso, con naranja y bergamota, y luego muestra rosa y jazmín. Cierra con pachulí, vetiver y vainilla. Es un aroma elegante y versátil que funciona de día y de noche.","nt":{"s":"naranja, bergamota, mandarina, pomelo","c":"rosa turca, jazmín, ylang-ylang","f":"pachulí, vetiver, vainilla, haba tonka, almizcle blanco"},"k":"Perfume"},
+ {"b":"Al Haramain","n":"Aqua Dubai","img":"img/al-haramain-aqua-dubai-extrait-100ml.png","t":["Unisex","Árabe"],"c":"EDP","sz":[{"ml":100,"p":39500,"st":1}],"a":["Fresco","Frutal","Ámbar"],"d":"Abre fresco y brillante con bergamota, notas verdes y mandarina, y luego muestra un corazón frutal de melón, piña y grosella negra con ámbar. Cierra con almizcle, vainilla y un toque verde de gálbano. Es veraniego y fácil de usar, apto para hombre y mujer.","nt":{"s":"bergamota, notas verdes, mandarina","c":"melón, piña, ámbar, grosella negra","f":"almizcle, vainilla, gálbano, petitgrain"},"k":"Perfume"},
+ {"img":"img/victoria-s-secret-crema-aqua-kiss.png","b":"Victoria's Secret","n":"Crema Aqua Kiss","t":["Femenino","Diseñador","Crema corporal"],"c":"","sz":[{"ml":0,"p":11500,"st":1,"u":"Crema corporal"}],"a":["Fresco"],"d":"Crema corporal de Victoria's Secret de la línea Aqua Kiss, con un aroma fresco y limpio que hidrata la piel y deja una sensación suave.","k":"Body"},
+ {"img":"img/armaf-body-spray-odyssey-candee.png","b":"Armaf","n":"Body Spray Odyssey Candee","t":["Femenino","Árabe","Body spray"],"c":"","sz":[{"ml":0,"p":4500,"st":1,"u":"Body spray"}],"a":["Frutal","Dulce"],"d":"Body spray de la línea Odyssey Candee: aroma dulce y afrutado, ligero y juvenil, para refrescarte durante el día.","k":"Body"},
+ {"img":"img/armaf-body-spray-odyssey-mango.png","b":"Armaf","n":"Body Spray Odyssey Mango","t":["Masculino","Árabe","Body spray"],"c":"","sz":[{"ml":0,"p":4500,"st":1,"u":"Body spray"}],"a":["Frutal","Dulce"],"d":"Body spray de la línea Odyssey con aroma a mango: frutal, dulce y veraniego, para refrescarte durante el día.","k":"Body"},
+ {"img":"img/armaf-body-spray-odyssey-bahamas.png","b":"Armaf","n":"Body Spray Odyssey Bahamas","t":["Masculino","Árabe","Body spray"],"c":"","sz":[{"ml":0,"p":4500,"st":1,"u":"Body spray"}],"a":["Frutal","Fresco"],"d":"Body spray de la línea Odyssey Bahamas: aroma fresco y tropical, ideal para el calor y para reaplicar durante el día.","k":"Body"},
+ {"img":"img/armaf-body-spray-odyssey-limoni.png","b":"Armaf","n":"Body Spray Odyssey Limoni","t":["Masculino","Árabe","Body spray"],"c":"","sz":[{"ml":0,"p":4500,"st":1,"u":"Body spray"}],"a":["Cítrico","Fresco"],"d":"Body spray de la línea Odyssey Limoni: cítrico y refrescante, ideal para el calor y para reaplicar durante el día.","k":"Body"},
+ {"img":"img/armaf-body-spray-odyssey-mega.png","b":"Armaf","n":"Body Spray Odyssey Mega","t":["Masculino","Árabe","Body spray"],"c":"","sz":[{"ml":0,"p":4500,"st":1,"u":"Body spray"}],"a":["Especiado","Amaderado"],"d":"Body spray de la línea Odyssey Mega: aroma fresco y enérgico, para el día a día y para reaplicar cuando lo necesites.","k":"Body"},
+ {"img":"img/gucci-set-flora-gorgeous-jasmine-50ml.png","b":"Gucci","n":"Set Flora Gorgeous Jasmine","t":["Femenino","Diseñador","Set"],"c":"","sz":[{"ml":50,"p":53500,"st":1,"u":"50 ml + 10 ml"}],"a":["Floral"],"d":"Set de la línea Flora Gorgeous Jasmine de Gucci: perfume EDP de 50 ml más una presentación de viaje de 10 ml. Un floral pensado para regalar o para llevar contigo. El contenido exacto de las piezas puede variar según la presentación; consúltalo por WhatsApp.","k":"Set"},
+ {"img":"img/afnan-set-9pm.png","b":"Afnan","n":"Set 9pm","t":["Masculino","Árabe","Set"],"c":"","sz":[{"ml":0,"p":32000,"st":1,"u":"Set de 3 piezas"}],"a":["Dulce","Especiado","Ámbar"],"d":"Set de la línea 9pm de Afnan, con presentación de regalo. Su aroma es dulce y especiado, con manzana y canela sobre vainilla y ámbar. El contenido exacto de las piezas puede variar según la presentación; consúltalo por WhatsApp.","nt":{"s":"bergamota, lavandín, canela, manzana","c":"lirio de los valles, flor de azahar","f":"pachulí, ámbar, vainilla, haba tonka"},"k":"Set"},
+ {"b":"Jean Paul Gaultier","n":"Le Beau Paradise Garden","t":["Masculino","Diseñador"],"c":"EDP","sz":[],"a":["Fresco","Amaderado","Frutal"],"img":"img/Jean%20Paul%20Gaultier%20-%20Le%20Beau%20Paradise%20Garden%20-%20Anuncio.png","d":"Una fragancia verde y acuática que abre con agua de coco, pasa a un corazón de higo verde y termina con un fondo de sándalo.","nt":{"s":"agua de coco","c":"higo verde","f":"sándalo"},"k":"Perfume"},
+ {"b":"Jean Paul Gaultier","n":"Le Male","t":["Masculino","Diseñador"],"c":"EDT","sz":[],"a":["Fresco","Ámbar"],"img":"img/Jean%20Paul%20Gaultier%20-%20Le%20Male%20-%20Anuncio.png","d":"La menta aporta una salida fresca, seguida de un corazón limpio de lavanda y un fondo cálido de vainilla.","nt":{"s":"menta","c":"lavanda","f":"vainilla"},"k":"Perfume"},
+ {"b":"Jean Paul Gaultier","n":"Le Male Elixir Absolu","t":["Masculino","Diseñador"],"c":"Parfum Intense","sz":[],"a":["Ámbar","Especiado","Frutal"],"img":"img/Jean%20Paul%20Gaultier%20-%20Le%20Male%20Elixir%20Absolu%20-%20Anuncio.png","d":"Una fragancia ambarada y especiada que abre con ciruela, evoluciona hacia la lavanda y termina con un fondo cálido de haba tonka.","nt":{"s":"ciruela","c":"lavanda","f":"haba tonka"},"k":"Perfume"},
+].map((x,i)=>({img:"",k:"Perfume",...x,i}));
+const CONC={EDP:"Eau de Parfum",EDT:"Eau de Toilette",Parfum:"Parfum","Parfum Intense":"Parfum Intense",Extrait:"Extrait de Parfum"};
+const AROMAS={"Amaderado":"Amaderados","Cítrico":"Cítricos","Floral":"Florales","Frutal":"Frutales","Dulce":"Dulces","Especiado":"Especiados","Fresco":"Frescos","Ámbar":"Ámbar"};
+const AF=Object.keys(AROMAS).filter(a=>P.some(x=>x.a.includes(a)));
+
+const fmt=v=>"₡"+String(v).replace(/\B(?=(\d{3})+(?!\d))/g," ");
+const $=id=>document.getElementById(id);
+const lo=x=>Math.min(...x.sz.map(z=>z.p));
+const kOf=(i,ml)=>i+"|"+ml;
+const full=x=>x.b+" "+x.n;
+const szl=z=>(z.u||z.ml+" ml")+(z.x?" "+z.x:"");
+const cap=s=>s?s.charAt(0).toUpperCase()+s.slice(1):s;
+const NL=[["s","Salida"],["c","Corazón"],["f","Fondo"]];
+const phHtml=(x,big)=>`<svg viewBox="0 0 60 86" aria-hidden="true"><use href="#iso-v"/></svg><small>Foto próximamente</small>${x.img?`<span class="pi"><img src="${x.img}" alt="${full(x)}" loading="lazy" onerror="this.parentNode.remove()"></span>`:""}`;
+
+let f="",fa="",fk="",sq="",so="o",lim=24,lastKey="",cart={};
+try{cart=JSON.parse(localStorage.getItem("np_cart6")||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem("np_cart6",JSON.stringify(cart))}catch(e){}};
+const items=()=>Object.keys(cart).filter(k=>cart[k]>0).map(k=>{const [i,ml]=k.split("|"),p=P[+i],z=p&&p.sz.find(z=>z.ml==ml);return z?{...p,ml:z.ml,x:z.x,p:z.p,q:cart[k],key:k}:null}).filter(Boolean);
+const total=()=>items().reduce((a,x)=>a+x.p*x.q,0);
+const nItems=()=>items().reduce((a,x)=>a+x.q,0);
+const searchText=x=>(full(x)+" "+x.t.join(" ")+" "+x.c+" "+x.a.join(" ")+" "+x.d+" "+(x.nt?Object.values(x.nt).join(" "):"")).toLowerCase();
+
+function copyText(t){
+  const fb=()=>{const a=document.createElement("textarea");a.value=t;a.style.cssText="position:fixed;opacity:0;top:0";document.body.appendChild(a);a.select();try{document.execCommand("copy")}catch(e){}a.remove()};
+  try{if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t).catch(fb)}catch(e){}
+  fb();return Promise.resolve();
+}
+
+function renderAromaChips(){
+  $("achips").insertAdjacentHTML("beforeend",`<button class="chip" data-a="" aria-pressed="true">Todos</button>`+AF.map(a=>`<button class="chip" data-a="${a}" aria-pressed="false">${AROMAS[a]}</button>`).join(""));
+}
+function renderGrid(){
+  let r=P.filter(x=>(!f||x.t.includes(f))&&(!fk||x.k===fk)&&(!fa||x.a.includes(fa))&&(!sq||searchText(x).includes(sq)));
+  const key=[f,fa,fk,sq,so].join("|");if(key!==lastKey){lim=24;lastKey=key}
+  r.sort((a,b)=>{
+    if(so==="a"||so==="d"){
+      if(!a.sz.length||!b.sz.length)return Number(!a.sz.length)-Number(!b.sz.length);
+      return so==="a"?lo(a)-lo(b):lo(b)-lo(a);
+    }
+    return so==="n"?full(a).localeCompare(full(b),"es"):a.i-b.i;
+  });
+  $("grid").innerHTML=r.slice(0,lim).map(x=>{
+    const inquiry=!x.sz.length,multi=x.sz.length>1,k=kOf(x.i,x.sz[0]?.ml),q=cart[k]||0;
+    const act=inquiry
+      ?`<button class="btn" type="button" data-open="${x.i}">Consultar disponibilidad</button>`
+      :multi
+      ?`<button class="btn" type="button" data-open="${x.i}">Elegir tamaño</button>`
+      :q?`<div class="qty" role="group" aria-label="Cantidad de ${full(x)}"><button type="button" data-d="-1" data-k="${k}" aria-label="Quitar uno">−</button><output>${q} en tu pedido</output><button type="button" data-d="1" data-k="${k}" aria-label="Agregar uno">+</button></div>`
+        :`<button class="btn" type="button" data-add="${k}"><svg><use href="#i-cart"/></svg>Agregar al pedido</button>`;
+    return `<article class="card" data-card="${x.i}"><div class="ph${x.img?" has":""}">${phHtml(x)}</div>
+    <div class="bd"><span class="br">${x.b}</span><h3><button type="button" class="ttl" data-open="${x.i}">${x.n}</button></h3>
+    <span class="tg">${x.t.join(" · ")}</span>
+    <span class="tg2">${inquiry?x.c:(x.c?x.c+" · ":"")+(multi?x.sz.map(z=>z.ml).join(" / ")+" ml":szl(x.sz[0]))}</span>
+    <span class="ar">${x.a.length?"Aroma: "+x.a.slice(0,2).join(" · "):""}</span>
+    <span class="dv"><svg class="ico"><use href="#i-truck"/></svg>Entregas en la GAM</span>
+    <span class="pr">${inquiry?"Precio por consultar":(multi?"Desde ":"")+fmt(lo(x))}</span>${act}
+    <button type="button" class="alt" data-open="${x.i}">Ver detalles</button></div></article>`}).join("");
+  const parts=[f&&({Masculino:"Masculinos",Femenino:"Femeninos",Unisex:"Unisex",Diseñador:"Diseñador",Árabe:"Árabes"}[f]),fa&&AROMAS[fa]].filter(Boolean);
+  if(fk)parts.push({Perfume:"Perfumes",Set:"Sets",Body:"Body mist y cremas",Tester:"Testers"}[fk]);
+  $("count").textContent=r.length+(r.length===1?" producto":" productos")+(parts.length?" · "+parts.join(" · "):"");
+  $("more").hidden=r.length<=lim;
+  $("more").textContent=`Ver más productos (${r.length-lim} restantes)`;
+  $("clrf").hidden=!(f||fa||fk||sq);
+  document.querySelectorAll("#kchips .chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.k===fk));
+  $("empty").classList.toggle("on",!r.length);
+  document.querySelectorAll("#chips .chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.f===f));
+  document.querySelectorAll("#achips .chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.a===fa));
+}
+function clearFilters(){f="";fa="";fk="";sq="";$("q").value="";renderGrid()}
+
+function message(code){
+  const it=items(),nm=$("nm").value.trim();
+  let m=`*Proforma ${code}*\nHola Newt Parfum, quiero solicitar este pedido:\n\n`;
+  it.forEach((x,k)=>m+=`${k+1}. ${full(x)} ${szl(x)} × ${x.q} = ${fmt(x.p*x.q)}\n`);
+  m+=`\n*Total: ${fmt(total())}*\n`;
+  if(nm)m+=`Nombre: ${nm}\n`;
+  m+=`\nQuedo atento/a a la confirmación de disponibilidad y entrega.`;
+  return m;
+}
+const newCode=()=>{const d=new Date();return "NP-"+String(d.getMonth()+1).padStart(2,"0")+String(d.getDate()).padStart(2,"0")+"-"+Math.floor(100+Math.random()*900)};
+
+function renderCart(){
+  const it=items(),n=nItems();
+  $("hn").textContent=n;$("hn2").textContent=n;
+  $("cp").hidden=!n; $("cpt").textContent=`Mi pedido: ${n} · ${fmt(total())}`;
+  $("drb").innerHTML=it.length?it.map(x=>`<div class="li"><div><b>${full(x)}</b><small>${szl(x)} · ${fmt(x.p)} c/u</small></div><div class="lt">${fmt(x.p*x.q)}</div>
+    <div class="ctl"><div class="qty" role="group" aria-label="Cantidad de ${full(x)}"><button type="button" data-d="-1" data-k="${x.key}" aria-label="Quitar uno">−</button><output>${x.q}</output><button type="button" data-d="1" data-k="${x.key}" aria-label="Agregar uno">+</button></div>
+    <button type="button" class="rm" data-rm="${x.key}">Quitar</button></div></div>`).join("")
+    :`<div class="mt"><p><b>Tu pedido está vacío.</b></p><p>Agrega perfumes del catálogo para ver el total.</p><p style="margin-top:1em"><button class="btn main" type="button" data-close>Ver el catálogo</button></p></div>`;
+  $("drf").hidden=!it.length;
+  $("tot").textContent=fmt(total());
+  $("pv").textContent=message("NP-MMDD-###");
+  $("sendhelp").hidden=!!WA_NUM;
+  if($("dt").classList.contains("on"))updateDetail();
+}
+
+function change(k,d,where){
+  cart[k]=Math.max(0,Math.min(20,(cart[k]||0)+d));
+  if(!cart[k])delete cart[k];
+  save();renderGrid();renderCart();
+  const root=where==="dr"?$("dr"):$("grid");
+  const el=root.querySelector(`[data-k="${k}"][data-d="${d>0?1:-1}"]`)||root.querySelector(`[data-k="${k}"][data-d="1"]`)||root.querySelector(`[data-add="${k}"]`)||(where==="dr"?$("dr").querySelector("[data-close]"):null);
+  if(el)el.focus();
+}
+
+/* ---------- panel Mi pedido ---------- */
+let last=null;
+function openCart(){
+  if($("dt").classList.contains("on")){last=document.querySelector(`#grid [data-open="${cur}"]`);closeDetail(true)}else last=document.activeElement;
+  renderCart();$("ov").classList.add("on");$("dr").classList.add("on");document.body.style.overflow="hidden";$("dr").querySelector(".x").focus()}
+function closeCart(){$("ov").classList.remove("on");$("dr").classList.remove("on");document.body.style.overflow="";if(last&&last.focus)last.focus()}
+
+/* ---------- ficha de perfume ---------- */
+const dt=$("dt");let cur=0,sidx=0,dq=1,added=false,dlast=null;
+const curP=()=>P[cur],curS=()=>P[cur].sz[sidx],curK=()=>kOf(cur,curS().ml);
+function renderDetail(){
+  const p=curP();
+  $("dphc").innerHTML=phHtml(p,true);$("dphc").parentElement.classList.toggle("has",!!p.img);
+  $("dbr").textContent=p.b;$("dtt").textContent=p.n;
+  $("dtg").innerHTML=p.t.concat(p.c?[CONC[p.c]]:[]).map(x=>`<span class="tag">${x}</span>`).join("");
+  $("dar").innerHTML=p.a.length?`<b>Aroma:</b> ${p.a.join(" · ")}`:"";
+  $("dds").textContent=p.d||"";
+  $("dsz").innerHTML=p.sz.length>1
+    ?`<fieldset class="szs"><legend>Elige el tamaño</legend><div class="szr">${p.sz.map((z,k)=>`<label class="sz"><input type="radio" name="sz" value="${k}"${k===sidx?" checked":""}><span><b>${szl(z)}</b><small>${fmt(z.p)}</small></span></label>`).join("")}</div></fieldset>`
+    :p.sz.length?`<p class="one"><b>Tamaño:</b> ${szl(p.sz[0])}</p>`:"";
+  const n=p.nt,cols=n?NL.filter(([k])=>n[k]).map(([k,l])=>`<div><dt>${l}</dt><dd>${cap(n[k])}</dd></div>`).join(""):"";
+  $("dnt").innerHTML=cols?`<h3>Notas olfativas</h3><dl class="nts">${cols}</dl>`:"";
+  updateDetail();
+}
+function updateDetail(){
+  const z=curS(),inquiry=!z;
+  $("qlab").parentElement.hidden=inquiry;
+  $("dadd").hidden=inquiry;
+  $("dwa").innerHTML=`<svg><use href="#i-wa"/></svg>${inquiry?"Consultar por WhatsApp":"Pedir solo este por WhatsApp"}`;
+  $("dwa").href=waUrl(soloMsg());
+  $("dhint").hidden=!!WA_NUM;
+  $("ddv").textContent="Entregas en la GAM";
+  if(inquiry){
+    $("dpr").textContent="Precio por consultar";
+    $("dps").textContent="";
+    $("dav").innerHTML='<svg class="ico"><use href="#i-clock"/></svg>Consulta tamaños y disponibilidad';
+    $("dview").hidden=true;
+    $("dmsg").textContent=$("dmsg").dataset.copied||"";
+    return;
+  }
+  const have=cart[curK()]||0;
+  $("dpr").textContent=fmt(z.p);$("dps").textContent="· "+szl(z);
+  $("dav").innerHTML=z.st
+    ?`<svg class="ico"><use href="#i-ok"/></svg>En stock`
+    :`<svg class="ico"><use href="#i-clock"/></svg>Bajo pedido · la disponibilidad se confirma por WhatsApp`;
+  $("dq").textContent=dq;
+  $("dadd").innerHTML=`<svg><use href="#i-cart"/></svg>Agregar ${dq} al pedido · ${fmt(z.p*dq)}`;
+  const msg=$("dmsg").dataset.copied;
+  $("dmsg").textContent=msg?msg:(added?`Listo. En tu pedido: ${have} × ${szl(z)}. Total del pedido: ${fmt(total())}.`:(have?`Ya tienes ${have} de este tamaño en tu pedido.`:""));
+  $("dview").hidden=!have;
+}
+const soloMsg=()=>{
+  const p=curP(),z=curS();
+  return z
+    ?`Hola Newt Parfum, quiero pedir: ${full(p)} ${szl(z)} × ${dq} = ${fmt(z.p*dq)}.`
+    :`Hola Newt Parfum, quisiera consultar el precio, los tamaños y la disponibilidad de ${full(p)}.`;
+};
+function openDetail(i,opener){
+  cur=i;sidx=0;dq=1;added=false;dlast=opener||document.activeElement;delete $("dmsg").dataset.copied;
+  dt.dataset.v=site.classList.contains("mobile")?"mobile":site.classList.contains("tablet")?"tablet":"";
+  renderDetail();
+  $("ov2").classList.add("on");dt.classList.add("on");document.body.style.overflow="hidden";dt.scrollTop=0;$("dtback").focus();
+}
+function closeDetail(noFocus){
+  $("ov2").classList.remove("on");dt.classList.remove("on");
+  if(noFocus)return;
+  document.body.style.overflow="";
+  const el=document.querySelector(`#grid [data-open="${cur}"]`)||dlast;if(el&&el.focus)el.focus();
+}
+const touch=()=>{added=false;delete $("dmsg").dataset.copied};
+$("dsz").addEventListener("change",e=>{if(e.target.name==="sz"){sidx=+e.target.value;touch();updateDetail()}});
+$("dm").onclick=()=>{dq=Math.max(1,dq-1);touch();updateDetail()};
+$("dpl").onclick=()=>{dq=Math.min(20,dq+1);touch();updateDetail()};
+$("dadd").onclick=()=>{if(!curS())return;const k=curK();cart[k]=Math.min(20,(cart[k]||0)+dq);save();renderGrid();renderCart();delete $("dmsg").dataset.copied;added=true;updateDetail()};
+$("dwa").addEventListener("click",e=>{
+  const m=soloMsg();e.currentTarget.href=waUrl(m);
+  if(!WA_NUM){copyText(m);$("dmsg").dataset.copied="Mensaje copiado. Pégalo en el chat de WhatsApp y envíalo.";$("dmsg").textContent=$("dmsg").dataset.copied}
+});
+
+document.addEventListener("click",e=>{
+  const t=e.target;let b;
+  if(b=t.closest("[data-add]"))return change(b.dataset.add,1,"grid");
+  if(b=t.closest("[data-d]"))return change(b.dataset.k,+b.dataset.d,b.closest(".dr")?"dr":"grid");
+  if(b=t.closest("[data-rm]")){delete cart[b.dataset.rm];save();renderGrid();renderCart();return}
+  if(b=t.closest("[data-open]"))return openDetail(+b.dataset.open,b);
+  if(t.closest("[data-open-cart]"))return openCart();
+  if(t.closest("[data-close]"))return closeCart();
+  if(t.closest("[data-dclose]"))return closeDetail();
+  const c=t.closest(".card");if(c&&!t.closest("button,a,input"))return openDetail(+c.dataset.card,c.querySelector("[data-open]"));
+});
+$("clr").onclick=()=>{cart={};save();renderGrid();renderCart()};
+$("send").addEventListener("click",e=>{
+  const m=message(newCode());e.currentTarget.href=waUrl(m);
+  if(!WA_NUM)copyText(m);
+});
+$("nm").oninput=()=>{$("pv").textContent=message("NP-MMDD-###")};
+
+document.addEventListener("keydown",e=>{
+  const dlg=dt.classList.contains("on")?dt:$("dr").classList.contains("on")?$("dr"):null;
+  if(!dlg)return;
+  if(e.key==="Escape"){e.preventDefault();return dlg===dt?closeDetail():closeCart()}
+  if(e.key==="Tab"){const fs=[...dlg.querySelectorAll("button,a[href],input,summary")].filter(x=>!x.disabled&&!x.hidden&&x.offsetParent!==null);
+    if(!fs.length)return;const a=fs[0],z=fs[fs.length-1];
+    if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}
+});
+
+$("chips").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;f=b.dataset.f;renderGrid()};
+$("kchips").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;fk=b.dataset.k;renderGrid()};
+$("more").onclick=()=>{lim+=24;renderGrid()};
+$("achips").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;fa=b.dataset.a;renderGrid()};
+$("clrf").onclick=clearFilters;$("eclr").onclick=clearFilters;
+$("q").oninput=e=>{sq=e.target.value.trim().toLowerCase();renderGrid()};
+$("s").onchange=e=>{so=e.target.value;renderGrid()};
+
+const site=$("site");let sz=18;
+const setSz=d=>{sz=Math.max(16,Math.min(26,sz+d));site.style.setProperty("--fs",sz+"px");$("dr").style.fontSize=sz+"px";dt.style.fontSize=sz+"px"};
+$("fp").onclick=()=>setSz(2);$("fm").onclick=()=>setSz(-2);
+document.querySelectorAll(".mk [data-v]").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll(".mk [data-v]").forEach(x=>x.setAttribute("aria-pressed",x===b));
+  site.classList.remove("tablet","mobile");if(b.dataset.v)site.classList.add(b.dataset.v)});
+$("askwa").href=waUrl("Hola Newt Parfum, estoy buscando un perfume que no encontré en el catálogo: ");
+renderAromaChips();renderGrid();renderCart();
+</script>
+</body>
+</html>
