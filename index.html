@@ -393,6 +393,26 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--vino-suave);padding-to
   .fab a span{display:none}
   .fab a{padding:.4em .8em}
 }
+/* ---------- filtros en panel lateral (pantallas angostas) ---------- */
+.fbtn{display:none;align-items:center;gap:.5em;min-height:2.8em}
+.fbtn .num{background:var(--rosa);color:var(--vino);border-radius:999px;min-width:1.7em;height:1.7em;display:inline-flex;align-items:center;justify-content:center;font-size:.85em;font-weight:700}
+.fbtn .num[hidden]{display:none}
+.site.cmp .cats{display:none}
+.site.cmp .fbtn{display:inline-flex}
+.site.cmp .tools{position:sticky;top:0;z-index:15;background:var(--vino);padding:.6em 0;margin:0 0 1em;gap:.6em}
+.site.cmp .cl{order:3;flex-basis:100%}
+.fd{position:fixed;top:0;left:0;bottom:0;width:min(22em,88%);background:var(--crema);color:var(--vino);z-index:301;display:flex;flex-direction:column;
+  transform:translateX(-100%);visibility:hidden;transition:transform .25s,visibility .25s;font-family:var(--sans);font-size:18px;line-height:1.5;overflow-y:auto;overscroll-behavior:contain}
+.fd.on{transform:none;visibility:visible}
+.fd *{box-sizing:border-box}
+.fdb{flex:1;padding:1em 1.2em}
+.fd .frow{margin-bottom:1.3em}
+.fd .flab{min-width:100%;color:var(--vino-suave);font-weight:700}
+.fd .sep{display:none}
+.fd .chip{color:var(--vino);border-color:var(--rosa-prof)}
+.fd .chip[aria-pressed=true]{background:var(--vino);color:var(--crema);border-color:var(--vino)}
+.fdf{flex:none;position:sticky;bottom:0;padding:1em 1.2em 1.4em;border-top:2px solid var(--vino);background:#FBF1EB;display:flex;flex-direction:column;gap:.4em;align-items:stretch}
+.fdf .btn.main{background:var(--vino);color:var(--crema);border-color:var(--vino)}
 </style>
 </head>
 <body>
@@ -520,6 +540,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--vino-suave);padding-to
   <div class="wrap">
     <h2 id="hc">Catálogo</h2>
     <div class="tools">
+      <button class="btn fbtn" id="fopen" type="button" aria-haspopup="dialog">Filtros <span class="num" id="fnum" hidden></span></button>
       <div class="cl"><p class="count" id="count" aria-live="polite"></p><button class="chip" id="clrf" type="button" hidden>Quitar filtros</button></div>
       <div class="sort"><label for="s">Ordenar por</label>
         <select id="s"><option value="o">Destacados</option><option value="n">Nombre (A–Z)</option><option value="a">Precio: menor a mayor</option><option value="d">Precio: mayor a menor</option></select>
@@ -619,6 +640,16 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--vino-suave);padding-to
 
 </div>
 </div>
+
+<div class="ov" id="fov" data-fclose></div>
+<aside class="fd" id="fd" role="dialog" aria-modal="true" aria-labelledby="fdt">
+  <div class="dh"><h2 id="fdt">Filtros</h2><button class="x" type="button" data-fclose aria-label="Cerrar filtros">✕</button></div>
+  <div class="fdb" id="fdb"></div>
+  <div class="fdf">
+    <button class="btn main" type="button" data-fclose>Ver <span id="fres">productos</span></button>
+    <button class="rm" type="button" id="fclr">Quitar filtros</button>
+  </div>
+</aside>
 
 <div class="ov" id="ov" data-close></div>
 <aside class="dr" id="dr" role="dialog" aria-modal="true" aria-labelledby="drt">
@@ -945,6 +976,8 @@ function renderGrid(){
   $("more").hidden=r.length<=lim;
   if(r.length>lim)$("more").textContent=`Ver más productos (${r.length-lim} restantes)`;
   $("clrf").hidden=!(f||fa||fk||sq);
+  const nf=(f?1:0)+(fa?1:0)+(fk?1:0);$("fnum").hidden=!nf;$("fnum").textContent=nf;
+  $("fres").textContent=r.length+(r.length===1?" producto":" productos");
   document.querySelectorAll("#kchips .chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.k===fk));
   $("empty").classList.toggle("on",!r.length);
   document.querySelectorAll("#chips .chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.f===f));
@@ -1073,6 +1106,7 @@ document.addEventListener("click",e=>{
   if(b=t.closest("[data-rm]")){delete cart[b.dataset.rm];save();renderGrid();renderCart();return}
   if(b=t.closest("[data-open]"))return openDetail(+b.dataset.open,b);
   if(t.closest("[data-open-cart]"))return openCart();
+  if(t.closest("[data-fclose]"))return closeF();
   if(t.closest("[data-close]"))return closeCart();
   if(t.closest("[data-dclose]"))return closeDetail();
   const c=t.closest(".card");if(c&&!t.closest("button,a,input"))return openDetail(+c.dataset.card,c.querySelector("[data-open]"));
@@ -1085,9 +1119,9 @@ $("send").addEventListener("click",e=>{
 $("nm").oninput=()=>{$("pv").textContent=message("NP-MMDD-###")};
 
 document.addEventListener("keydown",e=>{
-  const dlg=dt.classList.contains("on")?dt:$("dr").classList.contains("on")?$("dr"):null;
+  const dlg=dt.classList.contains("on")?dt:$("dr").classList.contains("on")?$("dr"):$("fd").classList.contains("on")?$("fd"):null;
   if(!dlg)return;
-  if(e.key==="Escape"){e.preventDefault();return dlg===dt?closeDetail():closeCart()}
+  if(e.key==="Escape"){e.preventDefault();return dlg===dt?closeDetail():dlg===$("fd")?closeF():closeCart()}
   if(e.key==="Tab"){const fs=[...dlg.querySelectorAll("button,a[href],input,summary")].filter(x=>!x.disabled&&!x.hidden&&x.offsetParent!==null);
     if(!fs.length)return;const a=fs[0],z=fs[fs.length-1];
     if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}
@@ -1098,11 +1132,26 @@ $("kchips").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;fk=b.data
 $("more").onclick=()=>{lim+=24;renderGrid()};
 $("achips").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;fa=b.dataset.a;renderGrid()};
 $("clrf").onclick=clearFilters;$("eclr").onclick=clearFilters;
+/* ---------- panel de filtros (celular): los chips viven en el panel y vuelven a la barra en pantallas anchas ---------- */
+let flast=null;
+function openF(){flast=document.activeElement;$("fov").classList.add("on");$("fd").classList.add("on");document.body.style.overflow="hidden";$("fd").querySelector(".x").focus()}
+function closeF(){$("fov").classList.remove("on");$("fd").classList.remove("on");document.body.style.overflow="";if(flast&&flast.focus)flast.focus()}
+$("fopen").onclick=openF;$("fclr").onclick=clearFilters;
+let fmode=null;
+function layoutF(){
+  const c=$("site").clientWidth<=800;if(c===fmode)return;fmode=c;
+  $("site").classList.toggle("cmp",c);
+  const host=c?$("fdb"):document.querySelector("nav.cats .wrap");
+  ["chips","kchips","achips"].forEach(id=>host.appendChild($(id)));
+  if(!c)closeF();
+}
+if("ResizeObserver"in window)new ResizeObserver(layoutF).observe($("site"));
+layoutF();
 $("q").oninput=e=>{sq=e.target.value.trim().toLowerCase();renderGrid()};
 $("s").onchange=e=>{so=e.target.value;renderGrid()};
 
 const site=$("site");let sz=18;
-const setSz=d=>{sz=Math.max(16,Math.min(26,sz+d));site.style.setProperty("--fs",sz+"px");$("dr").style.fontSize=sz+"px";dt.style.fontSize=sz+"px"};
+const setSz=d=>{sz=Math.max(16,Math.min(26,sz+d));site.style.setProperty("--fs",sz+"px");$("dr").style.fontSize=sz+"px";$("fd").style.fontSize=sz+"px";dt.style.fontSize=sz+"px"};
 $("fp").onclick=()=>setSz(2);$("fm").onclick=()=>setSz(-2);
 document.querySelectorAll(".mk [data-v]").forEach(b=>b.onclick=()=>{
   document.querySelectorAll(".mk [data-v]").forEach(x=>x.setAttribute("aria-pressed",x===b));
